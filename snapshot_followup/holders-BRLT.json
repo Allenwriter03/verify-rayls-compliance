@@ -1,0 +1,91 @@
+{
+ "items": [
+  {
+   "address": {
+    "ens_domain_name": null,
+    "hash": "0x9B170C46e8f8B9E7706abca1045828dE45619e10",
+    "implementations": [
+     {
+      "address_hash": "0x68641DE71cfEa5a5d0D29712449Ee254bb1400C2",
+      "name": null
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": false,
+    "metadata": null,
+    "name": null,
+    "private_tags": [],
+    "proxy_type": "eip1967",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token_id": null,
+   "value": "10015003"
+  },
+  {
+   "address": {
+    "ens_domain_name": null,
+    "hash": "0xE6dfEdc5425EC7F61Af5D334EdDb990581037913",
+    "implementations": [],
+    "is_contract": false,
+    "is_scam": false,
+    "is_verified": false,
+    "metadata": null,
+    "name": null,
+    "private_tags": [],
+    "proxy_type": null,
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token_id": null,
+   "value": "9999999"
+  },
+  {
+   "address": {
+    "ens_domain_name": null,
+    "hash": "0x1c325A426045B7853FC5ad72Ae2169A4b36125EB",
+    "implementations": [],
+    "is_contract": false,
+    "is_scam": false,
+    "is_verified": false,
+    "metadata": null,
+    "name": null,
+    "private_tags": [],
+    "proxy_type": null,
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token_id": null,
+   "value": "1000000"
+  },
+  {
+   "address": {
+    "ens_domain_name": null,
+    "hash": "0x85842DA474E6e943F3980dEA69bD80dEb1883803",
+    "implementations": [
+     {
+      "address_hash": "0x68641DE71cfEa5a5d0D29712449Ee254bb1400C2",
+      "name": null
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": false,
+    "metadata": null,
+    "name": null,
+    "private_tags": [],
+    "proxy_type": "eip1967",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token_id": null,
+   "value": "4998"
+  }
+ ],
+ "next_page_params": null
+}

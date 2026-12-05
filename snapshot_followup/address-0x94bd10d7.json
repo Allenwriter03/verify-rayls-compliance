@@ -1,0 +1,33 @@
+{
+ "block_number_balance_updated_at": 15708610,
+ "coin_balance": "0",
+ "creation_status": "success",
+ "creation_transaction_hash": null,
+ "creator_address_hash": null,
+ "ens_domain_name": null,
+ "exchange_rate": null,
+ "has_beacon_chain_withdrawals": false,
+ "has_logs": true,
+ "has_token_transfers": true,
+ "has_tokens": true,
+ "has_validated_blocks": false,
+ "hash": "0x94bD10D7f58d02a4f01b9D45C52f1335df7A7892",
+ "implementations": [
+  {
+   "address_hash": "0x3E5c63644E683549055b9Be8653de26E0B4CD36E",
+   "name": null
+  }
+ ],
+ "is_contract": true,
+ "is_scam": false,
+ "is_verified": false,
+ "metadata": null,
+ "name": null,
+ "private_tags": [],
+ "proxy_type": "master_copy",
+ "public_tags": [],
+ "reputation": "ok",
+ "token": null,
+ "watchlist_address_id": null,
+ "watchlist_names": []
+}

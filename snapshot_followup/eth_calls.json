@@ -1,0 +1,849 @@
+{
+ "0x1811630b90e6966573e809270a5e9316a25de6fe:isAllowed(address):None": {
+  "request": {
+   "to": "0x1811630b90e6966573e809270a5e9316a25de6fe",
+   "data": "0xbabcc53900000000000000000000000094bd10d7f58d02a4f01b9d45c52f1335df7a7892"
+  },
+  "block": "0xf013fb",
+  "response": {
+   "jsonrpc": "2.0",
+   "result": "0x0000000000000000000000000000000000000000000000000000000000000001",
+   "id": 1
+  }
+ },
+ "0x1811630b90e6966573e809270a5e9316a25de6fe:balanceOf(address):None": {
+  "request": {
+   "to": "0x1811630b90e6966573e809270a5e9316a25de6fe",
+   "data": "0x70a0823100000000000000000000000094bd10d7f58d02a4f01b9d45c52f1335df7a7892"
+  },
+  "block": "0xf013fb",
+  "response": {
+   "jsonrpc": "2.0",
+   "result": "0x0000000000000000000000000000000000000000000000000000000000000000",
+   "id": 1
+  }
+ },
+ "A. requestDeposit(1 BRL1.p) from MY WALLET (not allowed)": {
+  "request": {
+   "to": "0x1811630b90e6966573e809270a5e9316a25de6fe",
+   "data": "0x85b77f450000000000000000000000000000000000000000000000000de0b6b3a7640000000000000000000000000000eb59450fbec01a4579a1f999f2e61e9a294e48bb000000000000000000000000eb59450fbec01a4579a1f999f2e61e9a294e48bb",
+   "from": "0xeb59450fbec01a4579a1f999f2e61e9a294e48bb"
+  },
+  "block": "0xf013fb",
+  "response": {
+   "jsonrpc": "2.0",
+   "error": {
+    "code": 3,
+    "data": "0x51ee5ed5000000000000000000000000eb59450fbec01a4579a1f999f2e61e9a294e48bb",
+    "message": "execution reverted"
+   },
+   "id": 1
+  }
+ },
+ "B. requestDeposit(1 BRL1.p) from LARGEST HOLDER (allowed, control)": {
+  "request": {
+   "to": "0x1811630b90e6966573e809270a5e9316a25de6fe",
+   "data": "0x85b77f450000000000000000000000000000000000000000000000000de0b6b3a76400000000000000000000000000009f939b630510d1d92ad7bdb40ce2348c318606030000000000000000000000009f939b630510d1d92ad7bdb40ce2348c31860603",
+   "from": "0x9f939b630510d1d92ad7bdb40ce2348c31860603"
+  },
+  "block": "0xf013fb",
+  "response": {
+   "jsonrpc": "2.0",
+   "error": {
+    "code": 3,
+    "data": "0xfb8f41b20000000000000000000000001811630b90e6966573e809270a5e9316a25de6fe00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000de0b6b3a7640000",
+    "message": "execution reverted"
+   },
+   "id": 1
+  }
+ },
+ "C. requestRedeem(1 share) from MY WALLET (not allowed)": {
+  "request": {
+   "to": "0x1811630b90e6966573e809270a5e9316a25de6fe",
+   "data": "0x7d41c86e0000000000000000000000000000000000000000000000000000000000000001000000000000000000000000eb59450fbec01a4579a1f999f2e61e9a294e48bb000000000000000000000000eb59450fbec01a4579a1f999f2e61e9a294e48bb",
+   "from": "0xeb59450fbec01a4579a1f999f2e61e9a294e48bb"
+  },
+  "block": "0xf013fb",
+  "response": {
+   "jsonrpc": "2.0",
+   "error": {
+    "code": 3,
+    "data": "0x51ee5ed5000000000000000000000000eb59450fbec01a4579a1f999f2e61e9a294e48bb",
+    "message": "execution reverted"
+   },
+   "id": 1
+  }
+ },
+ "D. transfer(1 wei of a share) from LARGEST HOLDER to MY WALLET": {
+  "request": {
+   "to": "0x1811630b90e6966573e809270a5e9316a25de6fe",
+   "data": "0xa9059cbb000000000000000000000000eb59450fbec01a4579a1f999f2e61e9a294e48bb0000000000000000000000000000000000000000000000000000000000000001",
+   "from": "0x9f939b630510d1d92ad7bdb40ce2348c31860603"
+  },
+  "block": "0xf013fb",
+  "response": {
+   "jsonrpc": "2.0",
+   "result": "0x0000000000000000000000000000000000000000000000000000000000000001",
+   "id": 1
+  }
+ },
+ "E. transfer(1 wei of a share) from LARGEST HOLDER to ANOTHER HOLDER (control)": {
+  "request": {
+   "to": "0x1811630b90e6966573e809270a5e9316a25de6fe",
+   "data": "0xa9059cbb0000000000000000000000003d6c273cf204aac022810901e5cddb9c81f3b2b30000000000000000000000000000000000000000000000000000000000000001",
+   "from": "0x9f939b630510d1d92ad7bdb40ce2348c31860603"
+  },
+  "block": "0xf013fb",
+  "response": {
+   "jsonrpc": "2.0",
+   "result": "0x0000000000000000000000000000000000000000000000000000000000000001",
+   "id": 1
+  }
+ },
+ "0x870c2c4cfaf895f55163385813164e5808ae7029:getRoleAdmin(bytes32):None": {
+  "request": {
+   "to": "0x870c2c4cfaf895f55163385813164e5808ae7029",
+   "data": "0x248a9ca365d7a28e3265b37a6474929f336521b332c1681b933f6cb9f3376673440d862a"
+  },
+  "block": "0xf013fb",
+  "response": {
+   "jsonrpc": "2.0",
+   "result": "0x0000000000000000000000000000000000000000000000000000000000000000",
+   "id": 1
+  }
+ },
+ "0x870c2c4cfaf895f55163385813164e5808ae7029:hasRole(bytes32,address):None": {
+  "request": {
+   "to": "0x870c2c4cfaf895f55163385813164e5808ae7029",
+   "data": "0x91d14854241ecf16d79d0f8dbfb92cbc07fe17840425976cf0667f022fe9877caa831b0800000000000000000000000014f918b1739e325ef588b725f1ee63c6215db335"
+  },
+  "block": "0xf013fb",
+  "response": {
+   "jsonrpc": "2.0",
+   "result": "0x0000000000000000000000000000000000000000000000000000000000000000",
+   "id": 1
+  }
+ },
+ "0x870c2c4cfaf895f55163385813164e5808ae7029:maxReportAge():None": {
+  "request": {
+   "to": "0x870c2c4cfaf895f55163385813164e5808ae7029",
+   "data": "0xc45e0d24"
+  },
+  "block": "0xf013fb",
+  "response": {
+   "jsonrpc": "2.0",
+   "result": "0x0000000000000000000000000000000000000000000000000000000000015180",
+   "id": 1
+  }
+ },
+ "0x870c2c4cfaf895f55163385813164e5808ae7029:maxReportDeviationBps():None": {
+  "request": {
+   "to": "0x870c2c4cfaf895f55163385813164e5808ae7029",
+   "data": "0x87251ff3"
+  },
+  "block": "0xf013fb",
+  "response": {
+   "jsonrpc": "2.0",
+   "result": "0x00000000000000000000000000000000000000000000000000000000000003e8",
+   "id": 1
+  }
+ },
+ "0x870c2c4cfaf895f55163385813164e5808ae7029:reportedAt():None": {
+  "request": {
+   "to": "0x870c2c4cfaf895f55163385813164e5808ae7029",
+   "data": "0x0a64cc54"
+  },
+  "block": "0xf013fb",
+  "response": {
+   "jsonrpc": "2.0",
+   "result": "0x000000000000000000000000000000000000000000000000000000006b115c60",
+   "id": 1
+  }
+ },
+ "0x870c2c4cfaf895f55163385813164e5808ae7029:deployedCapital():None": {
+  "request": {
+   "to": "0x870c2c4cfaf895f55163385813164e5808ae7029",
+   "data": "0xb0c660ee"
+  },
+  "block": "0xf013fb",
+  "response": {
+   "jsonrpc": "2.0",
+   "result": "0x00000000000000000000000000000000000000000000365d7443948fffad26b6",
+   "id": 1
+  }
+ },
+ "0x870c2c4cfaf895f55163385813164e5808ae7029:idleAssets():None": {
+  "request": {
+   "to": "0x870c2c4cfaf895f55163385813164e5808ae7029",
+   "data": "0xe16b03a3"
+  },
+  "block": "0xf013fb",
+  "response": {
+   "jsonrpc": "2.0",
+   "result": "0x0000000000000000000000000000000000000000000000004563918244f40000",
+   "id": 1
+  }
+ },
+ "0x870c2c4cfaf895f55163385813164e5808ae7029:totalSupply():None": {
+  "request": {
+   "to": "0x870c2c4cfaf895f55163385813164e5808ae7029",
+   "data": "0x18160ddd"
+  },
+  "block": "0xf013fb",
+  "response": {
+   "jsonrpc": "2.0",
+   "result": "0x0000000000000000000000000000000000000000000035dce3755f37a2402297",
+   "id": 1
+  }
+ },
+ "0x870c2c4cfaf895f55163385813164e5808ae7029:canReceive(address):None": {
+  "request": {
+   "to": "0x870c2c4cfaf895f55163385813164e5808ae7029",
+   "data": "0x90d370ba0000000000000000000000009f939b630510d1d92ad7bdb40ce2348c31860603"
+  },
+  "block": "0xf013fb",
+  "response": {
+   "jsonrpc": "2.0",
+   "result": "0x0000000000000000000000000000000000000000000000000000000000000000",
+   "id": 1
+  }
+ },
+ "0x870c2c4cfaf895f55163385813164e5808ae7029:maxDeposit(address):None": {
+  "request": {
+   "to": "0x870c2c4cfaf895f55163385813164e5808ae7029",
+   "data": "0x402d267d0000000000000000000000009f939b630510d1d92ad7bdb40ce2348c31860603"
+  },
+  "block": "0xf013fb",
+  "response": {
+   "jsonrpc": "2.0",
+   "result": "0x0000000000000000000000000000000000000000000000000000000000000000",
+   "id": 1
+  }
+ },
+ "0x7aa92401df4c0f52e744bb5c9d96caf5ab07d026:isKycApproved(address):None": {
+  "request": {
+   "to": "0x7aa92401df4c0f52e744bb5c9d96caf5ab07d026",
+   "data": "0xc824ecfa0000000000000000000000009f939b630510d1d92ad7bdb40ce2348c31860603"
+  },
+  "block": "0xf013fb",
+  "response": {
+   "jsonrpc": "2.0",
+   "result": "0x0000000000000000000000000000000000000000000000000000000000000000",
+   "id": 1
+  }
+ },
+ "0x870c2c4cfaf895f55163385813164e5808ae7029:canTransfer(address,address,uint256):None": {
+  "request": {
+   "to": "0x870c2c4cfaf895f55163385813164e5808ae7029",
+   "data": "0xe46638e600000000000000000000000094bd10d7f58d02a4f01b9d45c52f1335df7a78920000000000000000000000009f939b630510d1d92ad7bdb40ce2348c318606030000000000000000000000000000000000000000000000000000000000000001"
+  },
+  "block": "0xf013fb",
+  "response": {
+   "jsonrpc": "2.0",
+   "result": "0x0000000000000000000000000000000000000000000000000000000000000000",
+   "id": 1
+  }
+ },
+ "F. deposit(1 BRL1.p) into TKONE02 from MY WALLET": {
+  "request": {
+   "to": "0x870c2c4cfaf895f55163385813164e5808ae7029",
+   "data": "0x6e553f650000000000000000000000000000000000000000000000000de0b6b3a7640000000000000000000000000000eb59450fbec01a4579a1f999f2e61e9a294e48bb",
+   "from": "0xeb59450fbec01a4579a1f999f2e61e9a294e48bb"
+  },
+  "block": "0xf013fb",
+  "response": {
+   "jsonrpc": "2.0",
+   "error": {
+    "code": 3,
+    "data": "0x79012fb2000000000000000000000000eb59450fbec01a4579a1f999f2e61e9a294e48bb0000000000000000000000000000000000000000000000000de0b6b3a76400000000000000000000000000000000000000000000000000000000000000000000",
+    "message": "execution reverted"
+   },
+   "id": 1
+  }
+ },
+ "G. transfer(1 wei) of TKONE02 from the Safe to MY WALLET": {
+  "request": {
+   "to": "0x870c2c4cfaf895f55163385813164e5808ae7029",
+   "data": "0xa9059cbb000000000000000000000000eb59450fbec01a4579a1f999f2e61e9a294e48bb0000000000000000000000000000000000000000000000000000000000000001",
+   "from": "0x94bd10d7f58d02a4f01b9d45c52f1335df7a7892"
+  },
+  "block": "0xf013fb",
+  "response": {
+   "jsonrpc": "2.0",
+   "error": {
+    "code": 3,
+    "data": "0x0522e40400000000000000000000000094bd10d7f58d02a4f01b9d45c52f1335df7a7892000000000000000000000000eb59450fbec01a4579a1f999f2e61e9a294e48bb00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001",
+    "message": "execution reverted"
+   },
+   "id": 1
+  }
+ },
+ "0x7aa92401df4c0f52e744bb5c9d96caf5ab07d026:isAssetSealed(address):None": {
+  "request": {
+   "to": "0x7aa92401df4c0f52e744bb5c9d96caf5ab07d026",
+   "data": "0xf7a4688e0000000000000000000000006a05c0a11aae5366f0a2520695b516ff6372f26c"
+  },
+  "block": "0xf013fb",
+  "response": {
+   "jsonrpc": "2.0",
+   "result": "0x0000000000000000000000000000000000000000000000000000000000000000",
+   "id": 1
+  }
+ },
+ "0x7aa92401df4c0f52e744bb5c9d96caf5ab07d026:minLevelOf(address):None": {
+  "request": {
+   "to": "0x7aa92401df4c0f52e744bb5c9d96caf5ab07d026",
+   "data": "0xfd4fc4610000000000000000000000006a05c0a11aae5366f0a2520695b516ff6372f26c"
+  },
+  "block": "0xf013fb",
+  "response": {
+   "jsonrpc": "2.0",
+   "result": "0x0000000000000000000000000000000000000000000000000000000000000000",
+   "id": 1
+  }
+ },
+ "0x7aa92401df4c0f52e744bb5c9d96caf5ab07d026:getRoleAdmin(bytes32):None": {
+  "request": {
+   "to": "0x7aa92401df4c0f52e744bb5c9d96caf5ab07d026",
+   "data": "0x248a9ca3241ecf16d79d0f8dbfb92cbc07fe17840425976cf0667f022fe9877caa831b08"
+  },
+  "block": "0xf013fb",
+  "response": {
+   "jsonrpc": "2.0",
+   "result": "0x0000000000000000000000000000000000000000000000000000000000000000",
+   "id": 1
+  }
+ },
+ "0x36f480c489f4cf6aacf91c7605504a840060e376:decimals():None": {
+  "request": {
+   "to": "0x36f480c489f4cf6aacf91c7605504a840060e376",
+   "data": "0x313ce567"
+  },
+  "block": "0xf013fb",
+  "response": {
+   "jsonrpc": "2.0",
+   "result": "0x0000000000000000000000000000000000000000000000000000000000000006",
+   "id": 1
+  }
+ },
+ "0x36f480c489f4cf6aacf91c7605504a840060e376:totalSupply():None": {
+  "request": {
+   "to": "0x36f480c489f4cf6aacf91c7605504a840060e376",
+   "data": "0x18160ddd"
+  },
+  "block": "0xf013fb",
+  "response": {
+   "jsonrpc": "2.0",
+   "result": "0x000000000000000000000000000000000000000000000000000009184e72a000",
+   "id": 1
+  }
+ },
+ "0x36f480c489f4cf6aacf91c7605504a840060e376:compliance():None": {
+  "request": {
+   "to": "0x36f480c489f4cf6aacf91c7605504a840060e376",
+   "data": "0x6290865d"
+  },
+  "block": "0xf013fb",
+  "response": {
+   "jsonrpc": "2.0",
+   "result": "0x0000000000000000000000007aa92401df4c0f52e744bb5c9d96caf5ab07d026",
+   "id": 1
+  }
+ },
+ "0x36f480c489f4cf6aacf91c7605504a840060e376:balanceOf(address):None": {
+  "request": {
+   "to": "0x36f480c489f4cf6aacf91c7605504a840060e376",
+   "data": "0x70a082310000000000000000000000009b170c46e8f8b9e7706abca1045828de45619e10"
+  },
+  "block": "0xf013fb",
+  "response": {
+   "jsonrpc": "2.0",
+   "result": "0x000000000000000000000000000000000000000000000000000009184e72a000",
+   "id": 1
+  }
+ },
+ "0x36f480c489f4cf6aacf91c7605504a840060e376:canTransfer(address,address,uint256):None": {
+  "request": {
+   "to": "0x36f480c489f4cf6aacf91c7605504a840060e376",
+   "data": "0xe46638e60000000000000000000000009b170c46e8f8b9e7706abca1045828de45619e10000000000000000000000000eb59450fbec01a4579a1f999f2e61e9a294e48bb0000000000000000000000000000000000000000000000000000000000000001"
+  },
+  "block": "0xf013fb",
+  "response": {
+   "jsonrpc": "2.0",
+   "result": "0x0000000000000000000000000000000000000000000000000000000000000000",
+   "id": 1
+  }
+ },
+ "H-NF01. transfer(1 unit) from the holder contract to MY WALLET": {
+  "request": {
+   "to": "0x36f480c489f4cf6aacf91c7605504a840060e376",
+   "data": "0xa9059cbb000000000000000000000000eb59450fbec01a4579a1f999f2e61e9a294e48bb0000000000000000000000000000000000000000000000000000000000000001",
+   "from": "0x9b170c46e8f8b9e7706abca1045828de45619e10"
+  },
+  "block": "0xf013fb",
+  "response": {
+   "jsonrpc": "2.0",
+   "error": {
+    "code": 3,
+    "data": "0x0522e4040000000000000000000000009b170c46e8f8b9e7706abca1045828de45619e10000000000000000000000000eb59450fbec01a4579a1f999f2e61e9a294e48bb00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001",
+    "message": "execution reverted"
+   },
+   "id": 1
+  }
+ },
+ "0x424cdecec00bfe64be85f2d53a3e49ee28d05f05:decimals():None": {
+  "request": {
+   "to": "0x424cdecec00bfe64be85f2d53a3e49ee28d05f05",
+   "data": "0x313ce567"
+  },
+  "block": "0xf013fb",
+  "response": {
+   "jsonrpc": "2.0",
+   "result": "0x0000000000000000000000000000000000000000000000000000000000000006",
+   "id": 1
+  }
+ },
+ "0x424cdecec00bfe64be85f2d53a3e49ee28d05f05:totalSupply():None": {
+  "request": {
+   "to": "0x424cdecec00bfe64be85f2d53a3e49ee28d05f05",
+   "data": "0x18160ddd"
+  },
+  "block": "0xf013fb",
+  "response": {
+   "jsonrpc": "2.0",
+   "result": "0x000000000000000000000000000000000000000000000000000012309ce54000",
+   "id": 1
+  }
+ },
+ "0x424cdecec00bfe64be85f2d53a3e49ee28d05f05:compliance():None": {
+  "request": {
+   "to": "0x424cdecec00bfe64be85f2d53a3e49ee28d05f05",
+   "data": "0x6290865d"
+  },
+  "block": "0xf013fb",
+  "response": {
+   "jsonrpc": "2.0",
+   "result": "0x0000000000000000000000000000000000000000000000000000000000000000",
+   "id": 1
+  }
+ },
+ "0x424cdecec00bfe64be85f2d53a3e49ee28d05f05:balanceOf(address):None": {
+  "request": {
+   "to": "0x424cdecec00bfe64be85f2d53a3e49ee28d05f05",
+   "data": "0x70a082310000000000000000000000009b170c46e8f8b9e7706abca1045828de45619e10"
+  },
+  "block": "0xf013fb",
+  "response": {
+   "jsonrpc": "2.0",
+   "result": "0x000000000000000000000000000000000000000000000000000012309ce54000",
+   "id": 1
+  }
+ },
+ "0x424cdecec00bfe64be85f2d53a3e49ee28d05f05:canTransfer(address,address,uint256):None": {
+  "request": {
+   "to": "0x424cdecec00bfe64be85f2d53a3e49ee28d05f05",
+   "data": "0xe46638e60000000000000000000000009b170c46e8f8b9e7706abca1045828de45619e10000000000000000000000000eb59450fbec01a4579a1f999f2e61e9a294e48bb0000000000000000000000000000000000000000000000000000000000000001"
+  },
+  "block": "0xf013fb",
+  "response": {
+   "jsonrpc": "2.0",
+   "result": "0x0000000000000000000000000000000000000000000000000000000000000001",
+   "id": 1
+  }
+ },
+ "H-NF02. transfer(1 unit) from the holder contract to MY WALLET": {
+  "request": {
+   "to": "0x424cdecec00bfe64be85f2d53a3e49ee28d05f05",
+   "data": "0xa9059cbb000000000000000000000000eb59450fbec01a4579a1f999f2e61e9a294e48bb0000000000000000000000000000000000000000000000000000000000000001",
+   "from": "0x9b170c46e8f8b9e7706abca1045828de45619e10"
+  },
+  "block": "0xf013fb",
+  "response": {
+   "jsonrpc": "2.0",
+   "result": "0x0000000000000000000000000000000000000000000000000000000000000001",
+   "id": 1
+  }
+ },
+ "0x6a05c0a11aae5366f0a2520695b516ff6372f26c:decimals():None": {
+  "request": {
+   "to": "0x6a05c0a11aae5366f0a2520695b516ff6372f26c",
+   "data": "0x313ce567"
+  },
+  "block": "0xf013fb",
+  "response": {
+   "jsonrpc": "2.0",
+   "result": "0x0000000000000000000000000000000000000000000000000000000000000006",
+   "id": 1
+  }
+ },
+ "0x6a05c0a11aae5366f0a2520695b516ff6372f26c:totalSupply():None": {
+  "request": {
+   "to": "0x6a05c0a11aae5366f0a2520695b516ff6372f26c",
+   "data": "0x18160ddd"
+  },
+  "block": "0xf013fb",
+  "response": {
+   "jsonrpc": "2.0",
+   "result": "0x0000000000000000000000000000000000000000000000000000048c27395000",
+   "id": 1
+  }
+ },
+ "0x6a05c0a11aae5366f0a2520695b516ff6372f26c:compliance():None": {
+  "request": {
+   "to": "0x6a05c0a11aae5366f0a2520695b516ff6372f26c",
+   "data": "0x6290865d"
+  },
+  "block": "0xf013fb",
+  "response": {
+   "jsonrpc": "2.0",
+   "result": "0x0000000000000000000000000000000000000000000000000000000000000000",
+   "id": 1
+  }
+ },
+ "0x6a05c0a11aae5366f0a2520695b516ff6372f26c:balanceOf(address):None": {
+  "request": {
+   "to": "0x6a05c0a11aae5366f0a2520695b516ff6372f26c",
+   "data": "0x70a082310000000000000000000000008b6878e92fc08c89fbd7e36388492de839feedfd"
+  },
+  "block": "0xf013fb",
+  "response": {
+   "jsonrpc": "2.0",
+   "result": "0x0000000000000000000000000000000000000000000000000000048c27395000",
+   "id": 1
+  }
+ },
+ "0x6a05c0a11aae5366f0a2520695b516ff6372f26c:canTransfer(address,address,uint256):None": {
+  "request": {
+   "to": "0x6a05c0a11aae5366f0a2520695b516ff6372f26c",
+   "data": "0xe46638e60000000000000000000000008b6878e92fc08c89fbd7e36388492de839feedfd000000000000000000000000eb59450fbec01a4579a1f999f2e61e9a294e48bb0000000000000000000000000000000000000000000000000000000000000001"
+  },
+  "block": "0xf013fb",
+  "response": {
+   "jsonrpc": "2.0",
+   "result": "0x0000000000000000000000000000000000000000000000000000000000000001",
+   "id": 1
+  }
+ },
+ "H-NF03. transfer(1 unit) from the holder contract to MY WALLET": {
+  "request": {
+   "to": "0x6a05c0a11aae5366f0a2520695b516ff6372f26c",
+   "data": "0xa9059cbb000000000000000000000000eb59450fbec01a4579a1f999f2e61e9a294e48bb0000000000000000000000000000000000000000000000000000000000000001",
+   "from": "0x8b6878e92fc08c89fbd7e36388492de839feedfd"
+  },
+  "block": "0xf013fb",
+  "response": {
+   "jsonrpc": "2.0",
+   "result": "0x0000000000000000000000000000000000000000000000000000000000000001",
+   "id": 1
+  }
+ },
+ "0x94bd10d7f58d02a4f01b9d45c52f1335df7a7892:getThreshold():None": {
+  "request": {
+   "to": "0x94bd10d7f58d02a4f01b9d45c52f1335df7a7892",
+   "data": "0xe75235b8"
+  },
+  "block": "0xf013fb",
+  "response": {
+   "jsonrpc": "2.0",
+   "result": "0x0000000000000000000000000000000000000000000000000000000000000001",
+   "id": 1
+  }
+ },
+ "0x94bd10d7f58d02a4f01b9d45c52f1335df7a7892:getOwners():None": {
+  "request": {
+   "to": "0x94bd10d7f58d02a4f01b9d45c52f1335df7a7892",
+   "data": "0xa0e67e2b"
+  },
+  "block": "0xf013fb",
+  "response": {
+   "jsonrpc": "2.0",
+   "result": "0x0000000000000000000000000000000000000000000000000000000000000020000000000000000000000000000000000000000000000000000000000000000100000000000000000000000073b17a8d2b77269e95cc3079b4d88bdb17cec282",
+   "id": 1
+  }
+ },
+ "0x94bd10d7f58d02a4f01b9d45c52f1335df7a7892:VERSION():None": {
+  "request": {
+   "to": "0x94bd10d7f58d02a4f01b9d45c52f1335df7a7892",
+   "data": "0xffa1ad74"
+  },
+  "block": "0xf013fb",
+  "response": {
+   "jsonrpc": "2.0",
+   "result": "0x00000000000000000000000000000000000000000000000000000000000000200000000000000000000000000000000000000000000000000000000000000005312e332e30000000000000000000000000000000000000000000000000000000",
+   "id": 1
+  }
+ },
+ "0xc2ffea55357abe49c5ad4d7e8241f033ff4cc342:getThreshold():None": {
+  "request": {
+   "to": "0xc2ffea55357abe49c5ad4d7e8241f033ff4cc342",
+   "data": "0xe75235b8"
+  },
+  "block": "0xf013fb",
+  "response": {
+   "jsonrpc": "2.0",
+   "error": {
+    "code": 3,
+    "message": "execution reverted"
+   },
+   "id": 1
+  }
+ },
+ "0xc2ffea55357abe49c5ad4d7e8241f033ff4cc342:getOwners():None": {
+  "request": {
+   "to": "0xc2ffea55357abe49c5ad4d7e8241f033ff4cc342",
+   "data": "0xa0e67e2b"
+  },
+  "block": "0xf013fb",
+  "response": {
+   "jsonrpc": "2.0",
+   "error": {
+    "code": 3,
+    "message": "execution reverted"
+   },
+   "id": 1
+  }
+ },
+ "0xc2ffea55357abe49c5ad4d7e8241f033ff4cc342:VERSION():None": {
+  "request": {
+   "to": "0xc2ffea55357abe49c5ad4d7e8241f033ff4cc342",
+   "data": "0xffa1ad74"
+  },
+  "block": "0xf013fb",
+  "response": {
+   "jsonrpc": "2.0",
+   "error": {
+    "code": 3,
+    "message": "execution reverted"
+   },
+   "id": 1
+  }
+ },
+ "0x9b170c46e8f8b9e7706abca1045828de45619e10:getThreshold():None": {
+  "request": {
+   "to": "0x9b170c46e8f8b9e7706abca1045828de45619e10",
+   "data": "0xe75235b8"
+  },
+  "block": "0xf013fb",
+  "response": {
+   "jsonrpc": "2.0",
+   "error": {
+    "code": 3,
+    "message": "execution reverted"
+   },
+   "id": 1
+  }
+ },
+ "0x9b170c46e8f8b9e7706abca1045828de45619e10:getOwners():None": {
+  "request": {
+   "to": "0x9b170c46e8f8b9e7706abca1045828de45619e10",
+   "data": "0xa0e67e2b"
+  },
+  "block": "0xf013fb",
+  "response": {
+   "jsonrpc": "2.0",
+   "error": {
+    "code": 3,
+    "message": "execution reverted"
+   },
+   "id": 1
+  }
+ },
+ "0x9b170c46e8f8b9e7706abca1045828de45619e10:VERSION():None": {
+  "request": {
+   "to": "0x9b170c46e8f8b9e7706abca1045828de45619e10",
+   "data": "0xffa1ad74"
+  },
+  "block": "0xf013fb",
+  "response": {
+   "jsonrpc": "2.0",
+   "error": {
+    "code": 3,
+    "message": "execution reverted"
+   },
+   "id": 1
+  }
+ },
+ "0x8b6878e92fc08c89fbd7e36388492de839feedfd:getThreshold():None": {
+  "request": {
+   "to": "0x8b6878e92fc08c89fbd7e36388492de839feedfd",
+   "data": "0xe75235b8"
+  },
+  "block": "0xf013fb",
+  "response": {
+   "jsonrpc": "2.0",
+   "error": {
+    "code": 3,
+    "message": "execution reverted"
+   },
+   "id": 1
+  }
+ },
+ "0x8b6878e92fc08c89fbd7e36388492de839feedfd:getOwners():None": {
+  "request": {
+   "to": "0x8b6878e92fc08c89fbd7e36388492de839feedfd",
+   "data": "0xa0e67e2b"
+  },
+  "block": "0xf013fb",
+  "response": {
+   "jsonrpc": "2.0",
+   "error": {
+    "code": 3,
+    "message": "execution reverted"
+   },
+   "id": 1
+  }
+ },
+ "0x8b6878e92fc08c89fbd7e36388492de839feedfd:VERSION():None": {
+  "request": {
+   "to": "0x8b6878e92fc08c89fbd7e36388492de839feedfd",
+   "data": "0xffa1ad74"
+  },
+  "block": "0xf013fb",
+  "response": {
+   "jsonrpc": "2.0",
+   "error": {
+    "code": 3,
+    "message": "execution reverted"
+   },
+   "id": 1
+  }
+ },
+ "0x8fff24202c1360324571df9ca8aff5137a963492:asset():None": {
+  "request": {
+   "to": "0x8fff24202c1360324571df9ca8aff5137a963492",
+   "data": "0x38d52e0f"
+  },
+  "block": "0xf013fb",
+  "response": {
+   "jsonrpc": "2.0",
+   "result": "0x000000000000000000000000e14c117ea3eba1728cc8003590c04eb641f1e268",
+   "id": 1
+  }
+ },
+ "0x8fff24202c1360324571df9ca8aff5137a963492:compliance():None": {
+  "request": {
+   "to": "0x8fff24202c1360324571df9ca8aff5137a963492",
+   "data": "0x6290865d"
+  },
+  "block": "0xf013fb",
+  "response": {
+   "jsonrpc": "2.0",
+   "result": "0x0000000000000000000000000000000000000000000000000000000000000000",
+   "id": 1
+  }
+ },
+ "0x2bdbd4001eaf67077105b388a5cf2df26c65f1b7:asset():None": {
+  "request": {
+   "to": "0x2bdbd4001eaf67077105b388a5cf2df26c65f1b7",
+   "data": "0x38d52e0f"
+  },
+  "block": "0xf013fb",
+  "response": {
+   "jsonrpc": "2.0",
+   "result": "0x000000000000000000000000e14c117ea3eba1728cc8003590c04eb641f1e268",
+   "id": 1
+  }
+ },
+ "0x2bdbd4001eaf67077105b388a5cf2df26c65f1b7:compliance():None": {
+  "request": {
+   "to": "0x2bdbd4001eaf67077105b388a5cf2df26c65f1b7",
+   "data": "0x6290865d"
+  },
+  "block": "0xf013fb",
+  "response": {
+   "jsonrpc": "2.0",
+   "result": "0x0000000000000000000000000000000000000000000000000000000000000000",
+   "id": 1
+  }
+ },
+ "0xe14c117ea3eba1728cc8003590c04eb641f1e268:name():None": {
+  "request": {
+   "to": "0xe14c117ea3eba1728cc8003590c04eb641f1e268",
+   "data": "0x06fdde03"
+  },
+  "block": "0xf013fb",
+  "response": {
+   "jsonrpc": "2.0",
+   "result": "0x0000000000000000000000000000000000000000000000000000000000000020000000000000000000000000000000000000000000000000000000000000000a42524c5420546f6b656e00000000000000000000000000000000000000000000",
+   "id": 1
+  }
+ },
+ "0xe14c117ea3eba1728cc8003590c04eb641f1e268:symbol():None": {
+  "request": {
+   "to": "0xe14c117ea3eba1728cc8003590c04eb641f1e268",
+   "data": "0x95d89b41"
+  },
+  "block": "0xf013fb",
+  "response": {
+   "jsonrpc": "2.0",
+   "result": "0x0000000000000000000000000000000000000000000000000000000000000020000000000000000000000000000000000000000000000000000000000000000442524c5400000000000000000000000000000000000000000000000000000000",
+   "id": 1
+  }
+ },
+ "0xe14c117ea3eba1728cc8003590c04eb641f1e268:decimals():None": {
+  "request": {
+   "to": "0xe14c117ea3eba1728cc8003590c04eb641f1e268",
+   "data": "0x313ce567"
+  },
+  "block": "0xf013fb",
+  "response": {
+   "jsonrpc": "2.0",
+   "result": "0x0000000000000000000000000000000000000000000000000000000000000006",
+   "id": 1
+  }
+ },
+ "0xe14c117ea3eba1728cc8003590c04eb641f1e268:totalSupply():None": {
+  "request": {
+   "to": "0xe14c117ea3eba1728cc8003590c04eb641f1e268",
+   "data": "0x18160ddd"
+  },
+  "block": "0xf013fb",
+  "response": {
+   "jsonrpc": "2.0",
+   "result": "0x000000000000000000000000000000000000000000000000000000000140bd60",
+   "id": 1
+  }
+ },
+ "0xe14c117ea3eba1728cc8003590c04eb641f1e268:compliance():None": {
+  "request": {
+   "to": "0xe14c117ea3eba1728cc8003590c04eb641f1e268",
+   "data": "0x6290865d"
+  },
+  "block": "0xf013fb",
+  "response": {
+   "jsonrpc": "2.0",
+   "error": {
+    "code": 3,
+    "message": "execution reverted"
+   },
+   "id": 1
+  }
+ },
+ "0xe14c117ea3eba1728cc8003590c04eb641f1e268:paused():None": {
+  "request": {
+   "to": "0xe14c117ea3eba1728cc8003590c04eb641f1e268",
+   "data": "0x5c975abb"
+  },
+  "block": "0xf013fb",
+  "response": {
+   "jsonrpc": "2.0",
+   "result": "0x0000000000000000000000000000000000000000000000000000000000000000",
+   "id": 1
+  }
+ },
+ "0xe14c117ea3eba1728cc8003590c04eb641f1e268:canReceive(address):None": {
+  "request": {
+   "to": "0xe14c117ea3eba1728cc8003590c04eb641f1e268",
+   "data": "0x90d370ba000000000000000000000000eb59450fbec01a4579a1f999f2e61e9a294e48bb"
+  },
+  "block": "0xf013fb",
+  "response": {
+   "jsonrpc": "2.0",
+   "error": {
+    "code": 3,
+    "message": "execution reverted"
+   },
+   "id": 1
+  }
+ }
+}
