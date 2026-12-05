@@ -10,6 +10,8 @@ Three read-only Python scripts read the compliance controls written into TokenOn
 | 2. Test the gates | `verify_compliance_followup.py` | `output_followup.txt` | 15,733,755 | 3 Dec 2026, 21:58:18 |
 | 3. DEX pools and proxy code | `verify_compliance_dexcheck.py` | `output_dexcheck.txt` | 15,760,568 | 4 Dec 2026, 07:33:58 |
 
+Explorer reads used in the article outside these runs are listed in `explorer_reads.md`, with the date of each read and a link to every transaction or page. Details rechecked on 5 Dec 2026 before publishing are marked there.
+
 ## What each run does
 
 1. **Read the controls.** Finds the contracts by name on the Rayls explorer, reads their settings (compliance module, caps, report limits, deployed capital, roles) at the pinned block, asks each allowlist about my wallet, the zero address and the largest holder, reads every role grant and revoke up to that block, and saves the verified source code.
@@ -26,17 +28,14 @@ python verify_compliance_dexcheck.py
 
 Python 3, standard library only. Run each once in an empty folder. Each prints to the screen and writes its output file line by line; raw responses go to `snapshot/`, `snapshot_followup/` and `snapshot_dex/`. A new run reads a new block, so its numbers can differ from mine.
 
-## Files in this gist
+## Files in this repository
 
-`explorer_reads.md` lists the explorer reads the article uses outside the three runs (the 23 November transfers, BRLT's whitelist setting, the EURR search, RLSTKONE02's first shares), with a link to each transaction or page.
-
-
-Gists don't allow folders, so the snapshot files are uploaded flat. Two files had the same name, so I renamed them here:
+The snapshot files from all three runs are uploaded flat, in the root of this repository. Two of them had the same name, so I renamed them here:
 
 - `snapshot_followup/pinned_block.json` → `followup__pinned_block.json`
 - `snapshot_dex/pinned_block.json` → `dex__pinned_block.json`
 
-Their SHA-256 hashes still match the lines in `output_followup.txt` and `output_dexcheck.txt`. Every other file keeps its name.
+Their SHA-256 hashes still match the lines in `output_followup.txt` and `output_dexcheck.txt`. Every other file keeps its name, so each hash line in the outputs can be checked against the file of the same name here.
 
 ## What these runs can't show
 
@@ -45,6 +44,7 @@ Their SHA-256 hashes still match the lines in `output_followup.txt` and `output_
 - A real rejected transaction. The gate tests are `eth_call` simulations against real chain state; nothing was sent.
 - Whether BRLT's whitelist is switched on. Run 3 read its code, not that setting; I checked it separately on the explorer's read tab on 4 Dec 2026 at about 12:27 UTC, and `whitelistEnabled` returned false (a current value, not pinned to a block).
 - Who controls the fund's manager and the debenture holder contracts. They share one unverified implementation.
-- Explorer reads (search, holders, verified source) are values at each run time; only the contract calls are pinned to the block.
+- Where the BRL1.p bridged out on 23 Nov 2026 went on Polygon. I didn't trace that side.
+- Explorer reads (search, holders, verified source, transfer histories) are values at the times given; only the contract calls are pinned to a block.
 
 This is an independent community project. It is not made, run or endorsed by Rayls, TokenOne or Lagoon.
