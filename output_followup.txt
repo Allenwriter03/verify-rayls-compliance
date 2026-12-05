@@ -1,0 +1,145 @@
+Compliance controls on the Rayls Public Chain: follow-up checks
+run at 2026-12-03 21:58 UTC
+all contract calls pinned to block 15,733,755 (2026-12-03 21:58:18 UTC)
+explorer API reads (holders, address info) are current values at run time
+simulations use eth_call: nothing is sent, signed or spent
+
+1. Investor vault RLSTKONE02 (Lagoon v0.6.0): simulated actions
+   isAllowed(my wallet 0xeb59…48bb) = False
+   balanceOf(my wallet) = 0
+   isAllowed(largest holder 0x9f93…0603) = True
+   balanceOf(largest holder) = 99937514710890080917950
+   isAllowed(vault Safe 0x94bd…7892) = True
+   balanceOf(vault Safe) = 0
+   A. requestDeposit(1 BRL1.p) from MY WALLET (not allowed)
+      result: REVERTS with AddressNotAllowed(address)
+   B. requestDeposit(1 BRL1.p) from LARGEST HOLDER (allowed, control)
+      result: REVERTS with ERC20InsufficientAllowance(address,uint256,uint256)
+   C. requestRedeem(1 share) from MY WALLET (not allowed)
+      result: REVERTS with AddressNotAllowed(address)
+   D. transfer(1 wei of a share) from LARGEST HOLDER to MY WALLET
+      result: would succeed (no revert)
+   E. transfer(1 wei of a share) from LARGEST HOLDER to ANOTHER HOLDER (control)
+      result: would succeed (no revert)
+
+2. Fund TKONE02 (RwaVaultV3) and its compliance module
+   getRoleAdmin(MANAGER_ROLE) = 0x0000000000000000000000000000000000000000000000000000000000000000  (= DEFAULT_ADMIN_ROLE)
+   getRoleAdmin(ORACLE_ROLE) = 0x0000000000000000000000000000000000000000000000000000000000000000  (= DEFAULT_ADMIN_ROLE)
+   getRoleAdmin(ENFORCER_ROLE) = 0x0000000000000000000000000000000000000000000000000000000000000000  (= DEFAULT_ADMIN_ROLE)
+   getRoleAdmin(PAUSER_ROLE) = 0x0000000000000000000000000000000000000000000000000000000000000000  (= DEFAULT_ADMIN_ROLE)
+   hasRole(MANAGER_ROLE, admin wallet 0x14f9…b335) = False
+   maxReportAge() = 86400
+   maxReportDeviationBps() = 1000
+   reportedAt() = 1796299872
+   deployedCapital() = 256731714976893859866294
+   idleAssets() = 5000000000000000000
+   totalSupply() = 254360097399418732421783
+   fund.canReceive(my wallet) = False   maxDeposit = 0   module.isKycApproved = False
+   fund.canReceive(vault Safe) = True   maxDeposit = 115792089237316195423570985008687907853269984665640564039457584007913129639935   module.isKycApproved = False
+   fund.canReceive(largest RLSTKONE02 holder) = False   maxDeposit = 0   module.isKycApproved = False
+   fund.canTransfer(Safe -> my wallet, 1) = False
+   fund.canTransfer(Safe -> largest holder, 1) = False
+   F. deposit(1 BRL1.p) into TKONE02 from MY WALLET
+      result: REVERTS with ERC4626ExceededMaxDeposit(address,uint256,uint256)
+   G. transfer(1 wei) of TKONE02 from the Safe to MY WALLET
+      result: REVERTS with CannotTransfer(address,address,uint256,uint256)
+   module.isAssetSealed(TKONE02) = False   minLevelOf(TKONE02) = 0
+   module.isAssetSealed(NF01) = False   minLevelOf(NF01) = 0
+   module.isAssetSealed(NF02) = False   minLevelOf(NF02) = 0
+   module.isAssetSealed(NF03) = False   minLevelOf(NF03) = 0
+   module.getRoleAdmin(MANAGER_ROLE) = 0x0000000000000000000000000000000000000000000000000000000000000000
+
+3. Debentures NF01-NF03
+   NF01: decimals = 6  totalSupply = 10000000000000  compliance() = 0x7aa92401df4c0f52e744bb5c9d96caf5ab07d026
+      balanceOf(holder 0x9b17…9e10) = 10000000000000
+      canTransfer(holder -> my wallet, 1) = False
+   H-NF01. transfer(1 unit) from the holder contract to MY WALLET
+      result: REVERTS with CannotTransfer(address,address,uint256,uint256)
+   NF02: decimals = 6  totalSupply = 20000000000000  compliance() = 0x0000000000000000000000000000000000000000
+      balanceOf(holder 0x9b17…9e10) = 20000000000000
+      canTransfer(holder -> my wallet, 1) = True
+   H-NF02. transfer(1 unit) from the holder contract to MY WALLET
+      result: would succeed (no revert)
+   NF03: decimals = 6  totalSupply = 5000000000000  compliance() = 0x0000000000000000000000000000000000000000
+      balanceOf(holder 0x8b68…edfd) = 5000000000000
+      canTransfer(holder -> my wallet, 1) = True
+   H-NF03. transfer(1 unit) from the holder contract to MY WALLET
+      result: would succeed (no revert)
+
+4. Identity of the contracts and wallets involved
+   RLSTKONE02 Safe 0x94bd10d7f58d02a4f01b9d45c52f1335df7a7892: code size 171 bytes  Safe? threshold=1 owners=['0x73b17a8d2b77269e95cc3079b4d88bdb17cec282'] version=1.3.0
+      explorer (current): name=None is_contract=True verified=False implementation=[None]
+   TKONE02 manager 0xc2ffea55357abe49c5ad4d7e8241f033ff4cc342: code size 183 bytes  Safe? threshold=reverted / not available (execution reverted) owners=reverted / not available (execution reverted) version=reverted / not available (execution reverted)
+      explorer (current): name=None is_contract=True verified=False implementation=[None]
+   NF01/NF02 holder 0x9b170c46e8f8b9e7706abca1045828de45619e10: code size 183 bytes  Safe? threshold=reverted / not available (execution reverted) owners=reverted / not available (execution reverted) version=reverted / not available (execution reverted)
+      explorer (current): name=None is_contract=True verified=False implementation=[None]
+   NF03 holder 0x8b6878e92fc08c89fbd7e36388492de839feedfd: code size 183 bytes  Safe? threshold=reverted / not available (execution reverted) owners=reverted / not available (execution reverted) version=reverted / not available (execution reverted)
+      explorer (current): name=None is_contract=True verified=False implementation=[None]
+   TKONE02 admin 0x14f918b1739e325ef588b725f1ee63c6215db335: code size 0 bytes
+      explorer (current): name=None is_contract=False verified=False implementation=[]
+   RLSTKONE02 owner 0x73b17a8d2b77269e95cc3079b4d88bdb17cec282: code size 0 bytes
+      explorer (current): name=None is_contract=False verified=False implementation=[]
+   BRL1.p admin 0x633ac5e2315b973417e8caa6b3ad2162e0461ce1: code size 0 bytes
+      explorer (current): name=None is_contract=False verified=False implementation=[]
+   largest RLSTKONE02 holder 0x9f939b630510d1d92ad7bdb40ce2348c31860603: code size 0 bytes
+      explorer (current): name=None is_contract=False verified=False implementation=[]
+
+5. BRLT (asset of TKONE01 and AMC01)
+   TKONE01.asset() = 0xe14c117ea3eba1728cc8003590c04eb641f1e268   compliance() = 0x0000000000000000000000000000000000000000
+   AMC01.asset() = 0xe14c117ea3eba1728cc8003590c04eb641f1e268   compliance() = 0x0000000000000000000000000000000000000000
+   BRLT name() = BRLT Token
+   BRLT symbol() = BRLT
+   BRLT decimals() = 6
+   BRLT totalSupply() = 21020000
+   BRLT compliance() = reverted / not available (execution reverted)
+   BRLT paused() = False
+   BRLT canReceive(my wallet) = reverted / not available (execution reverted)
+   explorer (current): name=ERC1967Proxy verified=True
+
+6. Holders now (explorer, current at run time): does any pool hold these assets?
+   BRL1.p: 9 holders listed
+      0xC7E33057e72A5331E9EcbdD8159995dE6c78f554  contract=False  name=None  value=16.343638
+      0x4DEE3358da4537a6B4428A551feb95C9A54C8FDC  contract=False  name=None  value=10.473911
+      0x870c2c4cfAf895f55163385813164E5808AE7029  contract=True  name=RwaVaultV3  value=5.000000
+      0x8acEB267fAe872049ffe96A740B5b0dc3a6ECf88  contract=False  name=None  value=2.000000
+      0x71AF09966CBED4434ccA97c40Fa38B8083548B95  contract=False  name=None  value=2.000000
+      0x4d76D208692c1B1c22D77350b89396D76C947e22  contract=False  name=None  value=1.000472
+      0xa54f6ac333dC33EE1F315B758FF0508C756F66e0  contract=False  name=None  value=0.000224
+      0x14f918B1739E325ef588b725F1EE63c6215DB335  contract=False  name=None  value=0.000000
+      0xC2FfEA55357ABe49c5Ad4d7E8241f033fF4CC342  contract=True  name=None  value=0.000000
+   RLSTKONE02: 9 holders listed
+      0x9F939b630510D1d92Ad7BDb40cE2348c31860603  contract=False  name=None  value=99,937.514711
+      0x3D6C273Cf204aac022810901E5cDdb9c81F3B2b3  contract=False  name=None  value=94,769.528944
+      0x4DEE3358da4537a6B4428A551feb95C9A54C8FDC  contract=False  name=None  value=50,042.831369
+      0x1569A4bB96f22B00EB07Fb4D556BC1ee8e06B8bA  contract=False  name=None  value=5,268.185091
+      0x93900b7A8e71e07dc053de5193FB3111ee888454  contract=False  name=None  value=4,717.251560
+      0xC7E33057e72A5331E9EcbdD8159995dE6c78f554  contract=False  name=None  value=385.660818
+      0x013453298a85F4e44317cB5aE9cfA28688D7311c  contract=False  name=None  value=4.978171
+      0x4d76D208692c1B1c22D77350b89396D76C947e22  contract=False  name=None  value=1.003375
+      0x1811630B90e6966573e809270a5e9316A25DE6fe  contract=True  name=Rayls Token One 02  value=0.000000
+   TKONE02: 3 holders listed
+      0x94bD10D7f58d02a4f01b9D45C52f1335df7A7892  contract=True  name=None  value=254,350.086331
+      0xE6dfEdc5425EC7F61Af5D334EdDb990581037913  contract=False  name=None  value=10.000000
+      0xa54f6ac333dC33EE1F315B758FF0508C756F66e0  contract=False  name=None  value=0.011068
+   BRLT: 4 holders listed
+      0x9B170C46e8f8B9E7706abca1045828dE45619e10  contract=True  name=None  value=0.000000
+      0xE6dfEdc5425EC7F61Af5D334EdDb990581037913  contract=False  name=None  value=0.000000
+      0x1c325A426045B7853FC5ad72Ae2169A4b36125EB  contract=False  name=None  value=0.000000
+      0x85842DA474E6e943F3980dEA69bD80dEb1883803  contract=True  name=None  value=0.000000
+
+SHA-256 of every saved file
+   ab8bf3eaaf216b5e7c068323a259a5f522f7b7f4f270f97aff4f420385504639  snapshot_followup/pinned_block.json
+   f23e8f52d19d02224c76f7b3cbd4f88e553069f57d104534e3d4ee04946813d4  snapshot_followup/address-0x94bd10d7.json
+   9c2518545d420879e20942a5353e479c82ae21405d090f4e14f614bcafe8df0e  snapshot_followup/address-0xc2ffea55.json
+   5281fe7a877bd2bd1de007ef11e36c043d3932ad05383c64680e9c6cd055550c  snapshot_followup/address-0x9b170c46.json
+   c95ff9ff22e04df94325f9c84297ce9bfbaacaf5c0a5c1c28c84a989ab9b9d53  snapshot_followup/address-0x8b6878e9.json
+   b79c1454e91967504a4a6e6f7a604e8f880e691f2ae95715404e3086aed06ba7  snapshot_followup/address-0x14f918b1.json
+   73b9c13addb8157b2aafdd75532d8948d9bd418eacd8f0423f7f80364b825458  snapshot_followup/address-0x73b17a8d.json
+   42497e451e7e43ba5762ffd7f2a7997618f9e1e9ba8831adbf8ab3ed52b517d2  snapshot_followup/address-0x633ac5e2.json
+   f157372ac84c65604b4a47cdcb185dade11489dd83e86ecf94b863ca663f1f9f  snapshot_followup/address-0x9f939b63.json
+   2fd94a71cb6e28e95558933590e625b6c94d83b264462887703d9870bd83ad79  snapshot_followup/address-brlt.json
+   109ee94a22b17933ae89ed6c6e879f6fa27d2bb28e71445a3d71894f3ab0f178  snapshot_followup/holders-BRL1.p.json
+   1a628f62cedb5de21dafe755a524650ad3f62c4f1c71edc1dc1ba0d5edf6a84e  snapshot_followup/holders-RLSTKONE02.json
+   4624b65ef1fa9be2862388f90c8d78360959c329dd05c18d260e25aafc9bb18c  snapshot_followup/holders-TKONE02.json
+   486f20f67089e3410ebb5627f66bfb3a27974700ac8c173f0e31fe77eece17ce  snapshot_followup/holders-BRLT.json
+   c53d56a2a9a1f8c7119c5e0ed918d7af9e7b21a3e7fdfb7ba3d2e544bdc12db9  snapshot_followup/eth_calls.json
