@@ -1,0 +1,24 @@
+{
+ "items": [
+  {
+   "address_hash": "0x424CdECec00bfe64be85F2d53A3e49Ee28d05F05",
+   "address_url": "/address/0x424CdECec00bfe64be85F2d53A3e49Ee28d05F05",
+   "certified": false,
+   "circulating_market_cap": null,
+   "exchange_rate": null,
+   "icon_url": null,
+   "is_smart_contract_address": true,
+   "is_smart_contract_verified": false,
+   "is_verified_via_admin_panel": false,
+   "name": "NF02",
+   "priority": 2,
+   "reputation": "ok",
+   "symbol": "NF02",
+   "token_type": "ERC-20",
+   "token_url": "/token/0x424CdECec00bfe64be85F2d53A3e49Ee28d05F05",
+   "total_supply": "20000000000000",
+   "type": "token"
+  }
+ ],
+ "next_page_params": null
+}

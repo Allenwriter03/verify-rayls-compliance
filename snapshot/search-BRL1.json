@@ -1,0 +1,55 @@
+{
+ "items": [
+  {
+   "address_hash": "0xA069d3798FEAb32994aC5D98A9F011DA6024f334",
+   "address_url": "/address/0xA069d3798FEAb32994aC5D98A9F011DA6024f334",
+   "certified": false,
+   "circulating_market_cap": null,
+   "exchange_rate": null,
+   "icon_url": null,
+   "is_smart_contract_address": true,
+   "is_smart_contract_verified": true,
+   "is_verified_via_admin_panel": false,
+   "name": "Bridged BRL1 (Polygon)",
+   "priority": 2,
+   "reputation": "ok",
+   "symbol": "BRL1.p",
+   "token_type": "ERC-20",
+   "token_url": "/token/0xA069d3798FEAb32994aC5D98A9F011DA6024f334",
+   "total_supply": "36818245000000000000",
+   "type": "token"
+  },
+  {
+   "address_hash": "0xe179A4577d4d4411F4eD58D1C9fF063083080eb4",
+   "address_url": "/address/0xe179A4577d4d4411F4eD58D1C9fF063083080eb4",
+   "certified": false,
+   "circulating_market_cap": null,
+   "exchange_rate": null,
+   "icon_url": null,
+   "is_smart_contract_address": true,
+   "is_smart_contract_verified": false,
+   "is_verified_via_admin_panel": false,
+   "name": "BRL1 Mock",
+   "priority": 2,
+   "reputation": "ok",
+   "symbol": "BRL1",
+   "token_type": "ERC-20",
+   "token_url": "/token/0xe179A4577d4d4411F4eD58D1C9fF063083080eb4",
+   "total_supply": "1000000000000000000000000",
+   "type": "token"
+  },
+  {
+   "address_hash": "0xCAcBa996CA4c2AC37144BA30BFEBC5f7cDBD36D7",
+   "certified": false,
+   "ens_info": null,
+   "is_smart_contract_address": true,
+   "is_smart_contract_verified": true,
+   "name": "BRL1p",
+   "priority": 0,
+   "reputation": "ok",
+   "type": "contract",
+   "url": "/address/0xCAcBa996CA4c2AC37144BA30BFEBC5f7cDBD36D7"
+  }
+ ],
+ "next_page_params": null
+}

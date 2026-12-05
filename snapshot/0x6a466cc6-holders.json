@@ -1,0 +1,40 @@
+[
+ {
+  "address": {
+   "ens_domain_name": null,
+   "hash": "0x633Ac5e2315b973417e8caa6B3Ad2162e0461ce1",
+   "implementations": [],
+   "is_contract": false,
+   "is_scam": false,
+   "is_verified": false,
+   "metadata": null,
+   "name": null,
+   "private_tags": [],
+   "proxy_type": null,
+   "public_tags": [],
+   "reputation": "ok",
+   "watchlist_names": []
+  },
+  "token_id": null,
+  "value": "10162701492537313"
+ },
+ {
+  "address": {
+   "ens_domain_name": null,
+   "hash": "0x6A09085c73a4596C42c5091B352Ab75A7bf0c741",
+   "implementations": [],
+   "is_contract": false,
+   "is_scam": false,
+   "is_verified": false,
+   "metadata": null,
+   "name": null,
+   "private_tags": [],
+   "proxy_type": null,
+   "public_tags": [],
+   "reputation": "ok",
+   "watchlist_names": []
+  },
+  "token_id": null,
+  "value": "1129189054726369"
+ }
+]

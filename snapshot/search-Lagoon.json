@@ -1,0 +1,41 @@
+{
+ "items": [
+  {
+   "address_hash": "0xd04DeaBa7fD06634764CbFfe140011C69063aC77",
+   "certified": false,
+   "ens_info": null,
+   "is_smart_contract_address": true,
+   "is_smart_contract_verified": true,
+   "name": "LagoonVault",
+   "priority": 0,
+   "reputation": "ok",
+   "type": "contract",
+   "url": "/address/0xd04DeaBa7fD06634764CbFfe140011C69063aC77"
+  },
+  {
+   "address_hash": "0x6fd3D1339e027d4c6D95aF36B99AC32F379d7F88",
+   "certified": false,
+   "ens_info": null,
+   "is_smart_contract_address": true,
+   "is_smart_contract_verified": true,
+   "name": "LagoonVaultProxy",
+   "priority": 0,
+   "reputation": "ok",
+   "type": "contract",
+   "url": "/address/0x6fd3D1339e027d4c6D95aF36B99AC32F379d7F88"
+  },
+  {
+   "address_hash": "0xF29514C94Db6d5780f2B6372abAeB0f1f5460070",
+   "certified": false,
+   "ens_info": null,
+   "is_smart_contract_address": true,
+   "is_smart_contract_verified": true,
+   "name": "LagoonVaultProxy",
+   "priority": 0,
+   "reputation": "ok",
+   "type": "contract",
+   "url": "/address/0xF29514C94Db6d5780f2B6372abAeB0f1f5460070"
+  }
+ ],
+ "next_page_params": null
+}

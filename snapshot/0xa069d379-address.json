@@ -1,0 +1,50 @@
+{
+ "block_number_balance_updated_at": 15677885,
+ "coin_balance": "0",
+ "creation_status": "success",
+ "creation_transaction_hash": "0x25606f96f47da164639900820df48c9a7c1af0fd39d36d2af119c5b31ec7a2d3",
+ "creator_address_hash": "0x633Ac5e2315b973417e8caa6B3Ad2162e0461ce1",
+ "ens_domain_name": null,
+ "exchange_rate": null,
+ "has_beacon_chain_withdrawals": false,
+ "has_logs": true,
+ "has_token_transfers": false,
+ "has_tokens": false,
+ "has_validated_blocks": false,
+ "hash": "0xA069d3798FEAb32994aC5D98A9F011DA6024f334",
+ "implementations": [
+  {
+   "address_hash": "0xCAcBa996CA4c2AC37144BA30BFEBC5f7cDBD36D7",
+   "name": "BRL1p"
+  }
+ ],
+ "is_contract": true,
+ "is_scam": false,
+ "is_verified": true,
+ "metadata": null,
+ "name": "ERC1967Proxy",
+ "private_tags": [],
+ "proxy_type": "eip1967",
+ "public_tags": [],
+ "reputation": "ok",
+ "token": {
+  "address_hash": "0xA069d3798FEAb32994aC5D98A9F011DA6024f334",
+  "circulating_market_cap": null,
+  "circulating_supply": null,
+  "decimals": "18",
+  "exchange_rate": null,
+  "holders_count": "9",
+  "icon_url": null,
+  "name": "Bridged BRL1 (Polygon)",
+  "new_ui_multiplier": null,
+  "reputation": "ok",
+  "symbol": "BRL1.p",
+  "total_supply": "36818245000000000000",
+  "type": "ERC-20",
+  "ui_multiplier": null,
+  "ui_multiplier_effective_at": null,
+  "volume_24h": null
+ },
+ "watchlist_address_id": null,
+ "watchlist_names": []
+}

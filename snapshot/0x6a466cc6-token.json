@@ -1,0 +1,18 @@
+{
+ "address_hash": "0x6a466cc6841363873dDD048cB2dbE7b8D9bB7956",
+ "circulating_market_cap": null,
+ "circulating_supply": null,
+ "decimals": "18",
+ "exchange_rate": null,
+ "holders_count": "2",
+ "icon_url": null,
+ "name": "Token One Test 1",
+ "new_ui_multiplier": null,
+ "reputation": "ok",
+ "symbol": "TKNONETest1",
+ "total_supply": "11291890547263682",
+ "type": "ERC-20",
+ "ui_multiplier": null,
+ "ui_multiplier_effective_at": null,
+ "volume_24h": null
+}

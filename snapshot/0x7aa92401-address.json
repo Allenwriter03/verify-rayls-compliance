@@ -1,0 +1,33 @@
+{
+ "block_number_balance_updated_at": 15645258,
+ "coin_balance": "0",
+ "creation_status": "success",
+ "creation_transaction_hash": "0xbb474097bf040d3c655e403b12f17918c4b9c2e2e86dcbe0bbc2a7f57895841a",
+ "creator_address_hash": "0x14f918B1739E325ef588b725F1EE63c6215DB335",
+ "ens_domain_name": null,
+ "exchange_rate": null,
+ "has_beacon_chain_withdrawals": false,
+ "has_logs": true,
+ "has_token_transfers": false,
+ "has_tokens": false,
+ "has_validated_blocks": false,
+ "hash": "0x7Aa92401dF4C0f52E744bB5C9d96CaF5aB07D026",
+ "implementations": [
+  {
+   "address_hash": "0x539381daa5012B8E8cF91b79cD21865020cb7518",
+   "name": "ComplianceModuleV2"
+  }
+ ],
+ "is_contract": true,
+ "is_scam": false,
+ "is_verified": true,
+ "metadata": null,
+ "name": "ERC1967Proxy",
+ "private_tags": [],
+ "proxy_type": "eip1967",
+ "public_tags": [],
+ "reputation": "ok",
+ "token": null,
+ "watchlist_address_id": null,
+ "watchlist_names": []
+}

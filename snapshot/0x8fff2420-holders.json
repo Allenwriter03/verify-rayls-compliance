@@ -1,0 +1,141 @@
+[
+ {
+  "address": {
+   "ens_domain_name": null,
+   "hash": "0x8F5211B6007686E47311835aE51C8bb05F5Bb2D9",
+   "implementations": [
+    {
+     "address_hash": "0x68641DE71cfEa5a5d0D29712449Ee254bb1400C2",
+     "name": null
+    }
+   ],
+   "is_contract": true,
+   "is_scam": false,
+   "is_verified": false,
+   "metadata": null,
+   "name": null,
+   "private_tags": [],
+   "proxy_type": "eip1967",
+   "public_tags": [],
+   "reputation": "ok",
+   "watchlist_names": []
+  },
+  "token_id": null,
+  "value": "65953833637"
+ },
+ {
+  "address": {
+   "ens_domain_name": null,
+   "hash": "0xB2A452Ff403465FfCb7A11E9a97B907821f38424",
+   "implementations": [
+    {
+     "address_hash": "0x68641DE71cfEa5a5d0D29712449Ee254bb1400C2",
+     "name": null
+    }
+   ],
+   "is_contract": true,
+   "is_scam": false,
+   "is_verified": false,
+   "metadata": null,
+   "name": null,
+   "private_tags": [],
+   "proxy_type": "eip1967",
+   "public_tags": [],
+   "reputation": "ok",
+   "watchlist_names": []
+  },
+  "token_id": null,
+  "value": "59086488335"
+ },
+ {
+  "address": {
+   "ens_domain_name": null,
+   "hash": "0xed1B658021DA546598f866beeA166DBD29a92382",
+   "implementations": [
+    {
+     "address_hash": "0x68641DE71cfEa5a5d0D29712449Ee254bb1400C2",
+     "name": null
+    }
+   ],
+   "is_contract": true,
+   "is_scam": false,
+   "is_verified": false,
+   "metadata": null,
+   "name": null,
+   "private_tags": [],
+   "proxy_type": "eip1967",
+   "public_tags": [],
+   "reputation": "ok",
+   "watchlist_names": []
+  },
+  "token_id": null,
+  "value": "39426178146"
+ },
+ {
+  "address": {
+   "ens_domain_name": null,
+   "hash": "0x8991839C283a8BA1181E2E4Ed6e2aBBf8BA4B0dE",
+   "implementations": [
+    {
+     "address_hash": "0x68641DE71cfEa5a5d0D29712449Ee254bb1400C2",
+     "name": null
+    }
+   ],
+   "is_contract": true,
+   "is_scam": false,
+   "is_verified": false,
+   "metadata": null,
+   "name": null,
+   "private_tags": [],
+   "proxy_type": "eip1967",
+   "public_tags": [],
+   "reputation": "ok",
+   "watchlist_names": []
+  },
+  "token_id": null,
+  "value": "1795598691"
+ },
+ {
+  "address": {
+   "ens_domain_name": null,
+   "hash": "0xD56BdE13e50cAa8F7d835a842AE683df93d25210",
+   "implementations": [
+    {
+     "address_hash": "0x68641DE71cfEa5a5d0D29712449Ee254bb1400C2",
+     "name": null
+    }
+   ],
+   "is_contract": true,
+   "is_scam": false,
+   "is_verified": false,
+   "metadata": null,
+   "name": null,
+   "private_tags": [],
+   "proxy_type": "eip1967",
+   "public_tags": [],
+   "reputation": "ok",
+   "watchlist_names": []
+  },
+  "token_id": null,
+  "value": "49925007"
+ },
+ {
+  "address": {
+   "ens_domain_name": null,
+   "hash": "0xE6dfEdc5425EC7F61Af5D334EdDb990581037913",
+   "implementations": [],
+   "is_contract": false,
+   "is_scam": false,
+   "is_verified": false,
+   "metadata": null,
+   "name": null,
+   "private_tags": [],
+   "proxy_type": null,
+   "public_tags": [],
+   "reputation": "ok",
+   "watchlist_names": []
+  },
+  "token_id": null,
+  "value": "4990"
+ }
+]

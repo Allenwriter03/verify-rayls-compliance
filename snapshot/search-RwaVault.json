@@ -1,0 +1,41 @@
+{
+ "items": [
+  {
+   "address_hash": "0x870c2c4cfAf895f55163385813164E5808AE7029",
+   "certified": false,
+   "ens_info": null,
+   "is_smart_contract_address": true,
+   "is_smart_contract_verified": true,
+   "name": "RwaVaultV3",
+   "priority": 0,
+   "reputation": "ok",
+   "type": "contract",
+   "url": "/address/0x870c2c4cfAf895f55163385813164E5808AE7029"
+  },
+  {
+   "address_hash": "0x2BDbD4001EAF67077105b388a5Cf2df26c65f1b7",
+   "certified": false,
+   "ens_info": null,
+   "is_smart_contract_address": true,
+   "is_smart_contract_verified": true,
+   "name": "RwaVaultV3",
+   "priority": 0,
+   "reputation": "ok",
+   "type": "contract",
+   "url": "/address/0x2BDbD4001EAF67077105b388a5Cf2df26c65f1b7"
+  },
+  {
+   "address_hash": "0x8ffF24202C1360324571DF9cA8AFf5137A963492",
+   "certified": false,
+   "ens_info": null,
+   "is_smart_contract_address": true,
+   "is_smart_contract_verified": true,
+   "name": "RwaVaultV3",
+   "priority": 0,
+   "reputation": "ok",
+   "type": "contract",
+   "url": "/address/0x8ffF24202C1360324571DF9cA8AFf5137A963492"
+  }
+ ],
+ "next_page_params": null
+}

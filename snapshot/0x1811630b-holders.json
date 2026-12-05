@@ -1,0 +1,178 @@
+[
+ {
+  "address": {
+   "ens_domain_name": null,
+   "hash": "0x9F939b630510D1d92Ad7BDb40cE2348c31860603",
+   "implementations": [],
+   "is_contract": false,
+   "is_scam": false,
+   "is_verified": false,
+   "metadata": null,
+   "name": null,
+   "private_tags": [],
+   "proxy_type": null,
+   "public_tags": [],
+   "reputation": "ok",
+   "watchlist_names": []
+  },
+  "token_id": null,
+  "value": "99937514710890080917950"
+ },
+ {
+  "address": {
+   "ens_domain_name": null,
+   "hash": "0x3D6C273Cf204aac022810901E5cDdb9c81F3B2b3",
+   "implementations": [],
+   "is_contract": false,
+   "is_scam": false,
+   "is_verified": false,
+   "metadata": null,
+   "name": null,
+   "private_tags": [],
+   "proxy_type": null,
+   "public_tags": [],
+   "reputation": "ok",
+   "watchlist_names": []
+  },
+  "token_id": null,
+  "value": "94769528943793654645630"
+ },
+ {
+  "address": {
+   "ens_domain_name": null,
+   "hash": "0x4DEE3358da4537a6B4428A551feb95C9A54C8FDC",
+   "implementations": [],
+   "is_contract": false,
+   "is_scam": false,
+   "is_verified": false,
+   "metadata": null,
+   "name": null,
+   "private_tags": [],
+   "proxy_type": null,
+   "public_tags": [],
+   "reputation": "ok",
+   "watchlist_names": []
+  },
+  "token_id": null,
+  "value": "50042831369143800438671"
+ },
+ {
+  "address": {
+   "ens_domain_name": null,
+   "hash": "0x1569A4bB96f22B00EB07Fb4D556BC1ee8e06B8bA",
+   "implementations": [],
+   "is_contract": false,
+   "is_scam": false,
+   "is_verified": false,
+   "metadata": null,
+   "name": null,
+   "private_tags": [],
+   "proxy_type": null,
+   "public_tags": [],
+   "reputation": "ok",
+   "watchlist_names": []
+  },
+  "token_id": null,
+  "value": "5268185091112729857583"
+ },
+ {
+  "address": {
+   "ens_domain_name": null,
+   "hash": "0x93900b7A8e71e07dc053de5193FB3111ee888454",
+   "implementations": [],
+   "is_contract": false,
+   "is_scam": false,
+   "is_verified": false,
+   "metadata": null,
+   "name": null,
+   "private_tags": [],
+   "proxy_type": null,
+   "public_tags": [],
+   "reputation": "ok",
+   "watchlist_names": []
+  },
+  "token_id": null,
+  "value": "4717251559764204381635"
+ },
+ {
+  "address": {
+   "ens_domain_name": null,
+   "hash": "0xC7E33057e72A5331E9EcbdD8159995dE6c78f554",
+   "implementations": [],
+   "is_contract": false,
+   "is_scam": false,
+   "is_verified": false,
+   "metadata": null,
+   "name": null,
+   "private_tags": [],
+   "proxy_type": null,
+   "public_tags": [],
+   "reputation": "ok",
+   "watchlist_names": []
+  },
+  "token_id": null,
+  "value": "385660818486352951458"
+ },
+ {
+  "address": {
+   "ens_domain_name": null,
+   "hash": "0x013453298a85F4e44317cB5aE9cfA28688D7311c",
+   "implementations": [],
+   "is_contract": false,
+   "is_scam": false,
+   "is_verified": false,
+   "metadata": null,
+   "name": null,
+   "private_tags": [],
+   "proxy_type": null,
+   "public_tags": [],
+   "reputation": "ok",
+   "watchlist_names": []
+  },
+  "token_id": null,
+  "value": "4978171183945300731"
+ },
+ {
+  "address": {
+   "ens_domain_name": null,
+   "hash": "0x4d76D208692c1B1c22D77350b89396D76C947e22",
+   "implementations": [],
+   "is_contract": false,
+   "is_scam": false,
+   "is_verified": false,
+   "metadata": null,
+   "name": null,
+   "private_tags": [],
+   "proxy_type": null,
+   "public_tags": [],
+   "reputation": "ok",
+   "watchlist_names": []
+  },
+  "token_id": null,
+  "value": "1003375147108900808"
+ },
+ {
+  "address": {
+   "ens_domain_name": null,
+   "hash": "0x1811630B90e6966573e809270a5e9316A25DE6fe",
+   "implementations": [
+    {
+     "address_hash": "0xd04DeaBa7fD06634764CbFfe140011C69063aC77",
+     "name": "LagoonVault"
+    }
+   ],
+   "is_contract": true,
+   "is_scam": false,
+   "is_verified": false,
+   "metadata": null,
+   "name": "Rayls Token One 02",
+   "private_tags": [],
+   "proxy_type": "eip1967",
+   "public_tags": [],
+   "reputation": "ok",
+   "watchlist_names": []
+  },
+  "token_id": null,
+  "value": "2"
+ }
+]

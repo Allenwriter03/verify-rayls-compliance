@@ -1,0 +1,26 @@
+[
+ {
+  "address": {
+   "ens_domain_name": null,
+   "hash": "0x9B170C46e8f8B9E7706abca1045828dE45619e10",
+   "implementations": [
+    {
+     "address_hash": "0x68641DE71cfEa5a5d0D29712449Ee254bb1400C2",
+     "name": null
+    }
+   ],
+   "is_contract": true,
+   "is_scam": false,
+   "is_verified": false,
+   "metadata": null,
+   "name": null,
+   "private_tags": [],
+   "proxy_type": "eip1967",
+   "public_tags": [],
+   "reputation": "ok",
+   "watchlist_names": []
+  },
+  "token_id": null,
+  "value": "20000000000000"
+ }
+]

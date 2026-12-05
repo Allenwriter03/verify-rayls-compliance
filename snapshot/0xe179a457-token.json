@@ -1,0 +1,18 @@
+{
+ "address_hash": "0xe179A4577d4d4411F4eD58D1C9fF063083080eb4",
+ "circulating_market_cap": null,
+ "circulating_supply": null,
+ "decimals": "18",
+ "exchange_rate": null,
+ "holders_count": "1",
+ "icon_url": null,
+ "name": "BRL1 Mock",
+ "new_ui_multiplier": null,
+ "reputation": "ok",
+ "symbol": "BRL1",
+ "total_supply": "1000000000000000000000000",
+ "type": "ERC-20",
+ "ui_multiplier": null,
+ "ui_multiplier_effective_at": null,
+ "volume_24h": null
+}

@@ -1,0 +1,24 @@
+{
+ "items": [
+  {
+   "address_hash": "0x6A05c0A11AAe5366F0A2520695b516ff6372f26c",
+   "address_url": "/address/0x6A05c0A11AAe5366F0A2520695b516ff6372f26c",
+   "certified": false,
+   "circulating_market_cap": null,
+   "exchange_rate": null,
+   "icon_url": null,
+   "is_smart_contract_address": true,
+   "is_smart_contract_verified": false,
+   "is_verified_via_admin_panel": false,
+   "name": "NF03",
+   "priority": 2,
+   "reputation": "ok",
+   "symbol": "NF03",
+   "token_type": "ERC-20",
+   "token_url": "/token/0x6A05c0A11AAe5366F0A2520695b516ff6372f26c",
+   "total_supply": "5000000000000",
+   "type": "token"
+  }
+ ],
+ "next_page_params": null
+}

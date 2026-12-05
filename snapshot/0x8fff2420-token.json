@@ -1,0 +1,18 @@
+{
+ "address_hash": "0x8ffF24202C1360324571DF9cA8AFf5137A963492",
+ "circulating_market_cap": null,
+ "circulating_supply": null,
+ "decimals": "6",
+ "exchange_rate": null,
+ "holders_count": "6",
+ "icon_url": null,
+ "name": "TokenOne TIDC",
+ "new_ui_multiplier": null,
+ "reputation": "ok",
+ "symbol": "TKONE01",
+ "total_supply": "166312028806",
+ "type": "ERC-20",
+ "ui_multiplier": null,
+ "ui_multiplier_effective_at": null,
+ "volume_24h": null
+}

@@ -1,0 +1,18 @@
+{
+ "address_hash": "0x1811630B90e6966573e809270a5e9316A25DE6fe",
+ "circulating_market_cap": null,
+ "circulating_supply": null,
+ "decimals": "18",
+ "exchange_rate": null,
+ "holders_count": "9",
+ "icon_url": null,
+ "name": "Rayls Token One 02",
+ "new_ui_multiplier": null,
+ "reputation": "ok",
+ "symbol": "RLSTKONE02",
+ "total_supply": "255126954039521877394468",
+ "type": "ERC-20",
+ "ui_multiplier": null,
+ "ui_multiplier_effective_at": null,
+ "volume_24h": null
+}

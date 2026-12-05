@@ -1,0 +1,18 @@
+{
+ "address_hash": "0x0000000000000000000000000000000000000400",
+ "circulating_market_cap": null,
+ "circulating_supply": null,
+ "decimals": "18",
+ "exchange_rate": null,
+ "holders_count": "1267",
+ "icon_url": null,
+ "name": "USD Rayls",
+ "new_ui_multiplier": null,
+ "reputation": "ok",
+ "symbol": "USDr",
+ "total_supply": "24956168434933504401529",
+ "type": "ERC-20",
+ "ui_multiplier": null,
+ "ui_multiplier_effective_at": null,
+ "volume_24h": null
+}

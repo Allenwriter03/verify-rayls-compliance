@@ -1,0 +1,50 @@
+{
+ "block_number_balance_updated_at": 15672239,
+ "coin_balance": "0",
+ "creation_status": "success",
+ "creation_transaction_hash": null,
+ "creator_address_hash": null,
+ "ens_domain_name": null,
+ "exchange_rate": null,
+ "has_beacon_chain_withdrawals": false,
+ "has_logs": true,
+ "has_token_transfers": true,
+ "has_tokens": true,
+ "has_validated_blocks": false,
+ "hash": "0x1811630B90e6966573e809270a5e9316A25DE6fe",
+ "implementations": [
+  {
+   "address_hash": "0xd04DeaBa7fD06634764CbFfe140011C69063aC77",
+   "name": "LagoonVault"
+  }
+ ],
+ "is_contract": true,
+ "is_scam": false,
+ "is_verified": false,
+ "metadata": null,
+ "name": "Rayls Token One 02",
+ "private_tags": [],
+ "proxy_type": "eip1967",
+ "public_tags": [],
+ "reputation": "ok",
+ "token": {
+  "address_hash": "0x1811630B90e6966573e809270a5e9316A25DE6fe",
+  "circulating_market_cap": null,
+  "circulating_supply": null,
+  "decimals": "18",
+  "exchange_rate": null,
+  "holders_count": "9",
+  "icon_url": null,
+  "name": "Rayls Token One 02",
+  "new_ui_multiplier": null,
+  "reputation": "ok",
+  "symbol": "RLSTKONE02",
+  "total_supply": "255126954039521877394468",
+  "type": "ERC-20",
+  "ui_multiplier": null,
+  "ui_multiplier_effective_at": null,
+  "volume_24h": null
+ },
+ "watchlist_address_id": null,
+ "watchlist_names": []
+}

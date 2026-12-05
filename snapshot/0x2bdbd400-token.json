@@ -1,0 +1,18 @@
+{
+ "address_hash": "0x2BDbD4001EAF67077105b388a5Cf2df26c65f1b7",
+ "circulating_market_cap": null,
+ "circulating_supply": null,
+ "decimals": "6",
+ "exchange_rate": null,
+ "holders_count": "8",
+ "icon_url": null,
+ "name": "AMC TIDC",
+ "new_ui_multiplier": null,
+ "reputation": "ok",
+ "symbol": "AMC01",
+ "total_supply": "191442095051",
+ "type": "ERC-20",
+ "ui_multiplier": null,
+ "ui_multiplier_effective_at": null,
+ "volume_24h": null
+}

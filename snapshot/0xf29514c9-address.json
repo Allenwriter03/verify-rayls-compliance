@@ -1,0 +1,33 @@
+{
+ "block_number_balance_updated_at": 15520597,
+ "coin_balance": "0",
+ "creation_status": "success",
+ "creation_transaction_hash": "0x41f2b3a653a2288d5cc73fd53224e958ac34d352a249a09e786b4e3d42e1e289",
+ "creator_address_hash": "0xcBCC2EbDC6Cb5ED8b6449b961d43F69E0AF3319e",
+ "ens_domain_name": null,
+ "exchange_rate": null,
+ "has_beacon_chain_withdrawals": false,
+ "has_logs": true,
+ "has_token_transfers": false,
+ "has_tokens": false,
+ "has_validated_blocks": false,
+ "hash": "0xF29514C94Db6d5780f2B6372abAeB0f1f5460070",
+ "implementations": [
+  {
+   "address_hash": "0x09c518C2932AC8866754be7e2988d6e6d5704654",
+   "name": "MockLogicRegistry"
+  }
+ ],
+ "is_contract": true,
+ "is_scam": false,
+ "is_verified": true,
+ "metadata": null,
+ "name": "LagoonVaultProxy",
+ "private_tags": [],
+ "proxy_type": "eip1967",
+ "public_tags": [],
+ "reputation": "ok",
+ "token": null,
+ "watchlist_address_id": null,
+ "watchlist_names": []
+}

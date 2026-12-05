@@ -1,0 +1,1355 @@
+{
+ "pinned_block": 15678959,
+ "pinned_block_time_utc": 1796264718,
+ "contracts": {
+  "0xa069d3798feab32994ac5d98a9f011da6024f334": {
+   "label": "BRL1.p (BRL1 bridged from Polygon)",
+   "name": "ERC1967Proxy",
+   "is_contract": true,
+   "verified": true,
+   "proxy_type": "eip1967",
+   "implementation": "0xCAcBa996CA4c2AC37144BA30BFEBC5f7cDBD36D7",
+   "abi_from": "0xCAcBa996CA4c2AC37144BA30BFEBC5f7cDBD36D7",
+   "source_name": "BRL1p",
+   "control_functions": [
+    "burn(address,uint256)",
+    "grantRole(bytes32,address)",
+    "mint(address,uint256)",
+    "pause()",
+    "pauseBridge()",
+    "renounceRole(bytes32,address)",
+    "revokeRole(bytes32,address)",
+    "unpause()",
+    "unpauseBridge()"
+   ],
+   "view_functions_matching": [
+    "BURNER_ROLE()",
+    "DEFAULT_ADMIN_ROLE()",
+    "MINTER_ROLE()",
+    "PAUSER_ROLE()",
+    "UPGRADER_ROLE()",
+    "bridgePaused()",
+    "getRoleAdmin(bytes32)",
+    "hasRole(bytes32,address)",
+    "paused()"
+   ],
+   "values_at_pinned_block": {
+    "BURNER_ROLE": "0x3c11d16cbaffd01df69ce1c404f6340ee057498f5f00246190ea54220576a848",
+    "DEFAULT_ADMIN_ROLE": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "MINTER_ROLE": "0x9f2df0fed2c77648de5860a4cc508cd0818c85b8b8a1ab4ceeef8d981c8956a6",
+    "PAUSER_ROLE": "0x65d7a28e3265b37a6474929f336521b332c1681b933f6cb9f3376673440d862a",
+    "UPGRADER_ROLE": "0x189ab7a9244df0848122154315af71fe140f3db0fe014031783b0946b8c9d2e3",
+    "UPGRADE_INTERFACE_VERSION": "5.0.0",
+    "bridgePaused": false,
+    "decimals": 18,
+    "name": "Bridged BRL1 (Polygon)",
+    "paused": false,
+    "proxiableUUID": "error: {'code': 3, 'data': '0xe07c8dba', 'message': 'execution reve",
+    "symbol": "BRL1.p",
+    "totalSupply": 36818245000000000000
+   },
+   "role_events": {
+    "granted": 5,
+    "revoked": 0,
+    "ownership_transfers": 0
+   },
+   "current_role_holders": [
+    {
+     "role": "DEFAULT_ADMIN_ROLE",
+     "account": "0x633ac5e2315b973417e8caa6b3ad2162e0461ce1"
+    },
+    {
+     "role": "UPGRADER_ROLE",
+     "account": "0x633ac5e2315b973417e8caa6b3ad2162e0461ce1"
+    },
+    {
+     "role": "BURNER_ROLE",
+     "account": "0xe56ddf65e311cddb71f69c0ac4d27e58b239d69a"
+    },
+    {
+     "role": "PAUSER_ROLE",
+     "account": "0x633ac5e2315b973417e8caa6b3ad2162e0461ce1"
+    },
+    {
+     "role": "MINTER_ROLE",
+     "account": "0xe56ddf65e311cddb71f69c0ac4d27e58b239d69a"
+    }
+   ],
+   "token": {
+    "symbol": "BRL1.p",
+    "total_supply": 36.818245,
+    "holders": "9"
+   },
+   "contract_holders": [
+    {
+     "name": "RwaVaultV3",
+     "address": "0x870c2c4cfAf895f55163385813164E5808AE7029",
+     "balance": 5.0
+    },
+    {
+     "name": "unnamed contract",
+     "address": "0xC2FfEA55357ABe49c5Ad4d7E8241f033fF4CC342",
+     "balance": 2.1589568258e-08
+    }
+   ]
+  },
+  "0x870c2c4cfaf895f55163385813164e5808ae7029": {
+   "label": "RwaVaultV3",
+   "name": "RwaVaultV3",
+   "is_contract": true,
+   "verified": true,
+   "proxy_type": null,
+   "implementation": null,
+   "abi_from": "0x870c2c4cfaf895f55163385813164e5808ae7029",
+   "source_name": "RwaVaultV3",
+   "control_functions": [
+    "deposit(uint256,address)",
+    "grantRole(bytes32,address)",
+    "mint(uint256,address)",
+    "pause()",
+    "redeem(uint256,address,address)",
+    "renounceRole(bytes32,address)",
+    "reportDeployedCapital(uint256)",
+    "returnCapital(uint256)",
+    "revokeRole(bytes32,address)",
+    "setCompliance(address)",
+    "setFrozenTokens(address,uint256,uint256)",
+    "setWithdrawPolicy(address)",
+    "unpause()",
+    "withdraw(uint256,address,address)",
+    "withdrawCapital(address,uint256)"
+   ],
+   "view_functions_matching": [
+    "DEFAULT_ADMIN_ROLE()",
+    "ENFORCER_ROLE()",
+    "ISSUER_ROLE()",
+    "MANAGER_ROLE()",
+    "ORACLE_ROLE()",
+    "PAUSER_ROLE()",
+    "compliance()",
+    "deployedCapital()",
+    "getFrozenTokens(address,uint256)",
+    "getRoleAdmin(bytes32)",
+    "hasRole(bytes32,address)",
+    "maxDeposit(address)",
+    "maxMint(address)",
+    "maxRedeem(address)",
+    "maxWithdraw(address)",
+    "minFirstDeposit()",
+    "paused()",
+    "previewDeposit(uint256)",
+    "previewMint(uint256)",
+    "previewRedeem(uint256)",
+    "previewWithdraw(uint256)",
+    "withdrawPolicy()"
+   ],
+   "values_at_pinned_block": {
+    "DEFAULT_ADMIN_ROLE": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "ENFORCER_ROLE": "0x973ef39d76cc2c6090feab1c030bec6ab5db557f64df047a4c4f9b5953cf1df3",
+    "ISSUER_ROLE": "0x114e74f6ea3bd819998f78687bfcb11b140da08e9b7d222fa9c1f1ba1f2aa122",
+    "MANAGER_ROLE": "0x241ecf16d79d0f8dbfb92cbc07fe17840425976cf0667f022fe9877caa831b08",
+    "ORACLE_ROLE": "0x68e79a7bf1e0bc45d0a330c573bc367f9cf464fd326078812f301165fbda4ef1",
+    "PAUSER_ROLE": "0x65d7a28e3265b37a6474929f336521b332c1681b933f6cb9f3376673440d862a",
+    "asset": "0xa069d3798feab32994ac5d98a9f011da6024f334",
+    "compliance": "0x7aa92401df4c0f52e744bb5c9d96caf5ab07d026",
+    "contractURI": "ipfs://bafkreiafn676to4kjhrewxj5lkjvxmeuk7ksz5rzwhb5xzvjhatb5mkwdu",
+    "decimals": 18,
+    "deployedCapital": 256571292298289238240857,
+    "idleAssets": 5000000000000000000,
+    "maxReportAge": 86400,
+    "maxReportDeviationBps": 1000,
+    "minFirstDeposit": 0,
+    "name": "TokenOne TIDC02",
+    "paused": false,
+    "reportedAt": 1796213469,
+    "symbol": "TKONE02",
+    "totalAssets": 256576292298289238240857,
+    "totalSupply": 254360097399418732421783,
+    "unbookedAssets": 0,
+    "withdrawPolicy": "0x0000000000000000000000000000000000000000"
+   },
+   "role_events": {
+    "granted": 6,
+    "revoked": 0,
+    "ownership_transfers": 0
+   },
+   "current_role_holders": [
+    {
+     "role": "DEFAULT_ADMIN_ROLE",
+     "account": "0x14f918b1739e325ef588b725f1ee63c6215db335"
+    },
+    {
+     "role": "ISSUER_ROLE",
+     "account": "0x0000000000000000000000000000000000000000"
+    },
+    {
+     "role": "MANAGER_ROLE",
+     "account": "0xc2ffea55357abe49c5ad4d7e8241f033ff4cc342"
+    },
+    {
+     "role": "PAUSER_ROLE",
+     "account": "0x14f918b1739e325ef588b725f1ee63c6215db335"
+    },
+    {
+     "role": "ORACLE_ROLE",
+     "account": "0x14f918b1739e325ef588b725f1ee63c6215db335"
+    },
+    {
+     "role": "ENFORCER_ROLE",
+     "account": "0x14f918b1739e325ef588b725f1ee63c6215db335"
+    }
+   ],
+   "token": {
+    "symbol": "TKONE02",
+    "total_supply": 254360.09739941874,
+    "holders": "3"
+   },
+   "contract_holders": [
+    {
+     "name": "unnamed contract",
+     "address": "0x94bD10D7f58d02a4f01b9D45C52f1335df7A7892",
+     "balance": 254350.08633128833
+    }
+   ]
+  },
+  "0x5b9565e27f5d50b14d3f660799f87e829a53fab2": {
+   "label": "Vault launch deposits",
+   "name": "ERC1967Proxy",
+   "is_contract": true,
+   "verified": true,
+   "proxy_type": "eip1967",
+   "implementation": "0x39Bf309Dba73c90F93f9aF74eEdB673f53447aCB",
+   "abi_from": "0x5b9565e27f5d50b14d3f660799f87e829a53fab2",
+   "source_name": "ERC1967Proxy",
+   "control_functions": [],
+   "view_functions_matching": [],
+   "values_at_pinned_block": {},
+   "role_events": {
+    "granted": 6,
+    "revoked": 0,
+    "ownership_transfers": 0
+   },
+   "current_role_holders": [
+    {
+     "role": "DEFAULT_ADMIN_ROLE",
+     "account": "0x633ac5e2315b973417e8caa6b3ad2162e0461ce1"
+    },
+    {
+     "role": "0x189ab7a9244df0848122154315af71fe140f3db0fe014031783b0946b8c9d2e3",
+     "account": "0x633ac5e2315b973417e8caa6b3ad2162e0461ce1"
+    },
+    {
+     "role": "0x2a3dab589bcc9747970dd85ac3f222668741ae51f2a1bbb8f8355be28dd8a868",
+     "account": "0x633ac5e2315b973417e8caa6b3ad2162e0461ce1"
+    },
+    {
+     "role": "0x2a3dab589bcc9747970dd85ac3f222668741ae51f2a1bbb8f8355be28dd8a868",
+     "account": "0x7513d6a402e582d180cfcd6d30c6d4e657451431"
+    },
+    {
+     "role": "0x65d7a28e3265b37a6474929f336521b332c1681b933f6cb9f3376673440d862a",
+     "account": "0x633ac5e2315b973417e8caa6b3ad2162e0461ce1"
+    },
+    {
+     "role": "0x97667070c54ef182b0f5858b034beac1b6f3089aa2d3188bb1e8929f4fa9b929",
+     "account": "0x633ac5e2315b973417e8caa6b3ad2162e0461ce1"
+    }
+   ]
+  },
+  "0x6a466cc6841363873ddd048cb2dbe7b8d9bb7956": {
+   "label": "Token One Test 1 (LagoonVault)",
+   "name": "Token One Test 1",
+   "is_contract": true,
+   "verified": false,
+   "proxy_type": "eip1967",
+   "implementation": "0xd04DeaBa7fD06634764CbFfe140011C69063aC77",
+   "abi_from": "0xd04DeaBa7fD06634764CbFfe140011C69063aC77",
+   "source_name": "LagoonVault",
+   "control_functions": [
+    "acceptOwnership()",
+    "addToBlacklist(address[])",
+    "addToWhitelist(address[])",
+    "cancelRequestDeposit()",
+    "cancelRequestDeposit(address)",
+    "cancelRequestRedeem(address)",
+    "claimSharesAndRequestRedeem(uint256)",
+    "deposit(uint256,address)",
+    "deposit(uint256,address,address)",
+    "lockSuperOperator()",
+    "mint(uint256,address)",
+    "mint(uint256,address,address)",
+    "pause()",
+    "redeem(uint256,address,address)",
+    "renounceOwnership()",
+    "requestDeposit(uint256,address,address)",
+    "requestDeposit(uint256,address,address,address)",
+    "requestRedeem(uint256,address,address)",
+    "revokeFromBlacklist(address[])",
+    "revokeFromWhitelist(address[])",
+    "setOperator(address,bool)",
+    "settleDeposit(uint256)",
+    "settleRedeem(uint256)",
+    "syncDeposit(uint256,address,address)",
+    "syncRedeem(uint256,address,uint256)",
+    "transferOwnership(address)",
+    "unpause()",
+    "updateMaxCap(uint256)",
+    "updateSuperOperator(address)",
+    "updateValuationManager(address)",
+    "updateWhitelistManager(address)",
+    "withdraw(uint256,address,address)"
+   ],
+   "view_functions_matching": [
+    "claimableDepositRequest(uint256,address)",
+    "claimableRedeemRequest(uint256,address)",
+    "isAllowed(address)",
+    "isCompliant(uint256,uint256,uint256)",
+    "isOperator(address,address)",
+    "maxCap()",
+    "maxDeposit(address)",
+    "maxMint(address)",
+    "maxRedeem(address)",
+    "maxWithdraw(address)",
+    "owner()",
+    "paused()",
+    "pendingDepositRequest(uint256,address)",
+    "pendingOwner()",
+    "pendingRedeemRequest(uint256,address)",
+    "previewDeposit(uint256)",
+    "previewMint(uint256)",
+    "previewRedeem(uint256)",
+    "previewSyncDeposit(uint256)",
+    "previewSyncRedeem(uint256)",
+    "previewWithdraw(uint256)"
+   ],
+   "values_at_pinned_block": {
+    "asset": "0xa069d3798feab32994ac5d98a9f011da6024f334",
+    "decimals": 18,
+    "isAsyncOnly": false,
+    "isTotalAssetsValid": false,
+    "maxCap": 115792089237316195423570985008687907853269984665640564039457584007913129639935,
+    "name": "Token One Test 1",
+    "owner": "0xa54f6ac333dc33ee1f315b758ff0508c756f66e0",
+    "paused": false,
+    "pendingOwner": "0x0000000000000000000000000000000000000000",
+    "safe": "0xa54f6ac333dc33ee1f315b758ff0508c756f66e0",
+    "share": "0x6a466cc6841363873ddd048cb2dbe7b8d9bb7956",
+    "symbol": "TKNONETest1",
+    "syncMode": 1,
+    "totalAssets": 11311608376244846,
+    "totalSupply": 11291890547263682,
+    "version": "v0.6.0"
+   },
+   "gate_checks": {
+    "isAllowed(my wallet (no access granted))": true,
+    "isAllowed(zero address)": true,
+    "isAllowed(largest current holder)": true
+   },
+   "role_events": {
+    "granted": 0,
+    "revoked": 0,
+    "ownership_transfers": 1
+   },
+   "current_role_holders": [],
+   "token": {
+    "symbol": "TKNONETest1",
+    "total_supply": 0.011291890547263681,
+    "holders": "2"
+   },
+   "contract_holders": []
+  },
+  "0x36f480c489f4cf6aacf91c7605504a840060e376": {
+   "label": "NF01 (NF01)",
+   "name": "CompliantERC20",
+   "is_contract": true,
+   "verified": true,
+   "proxy_type": null,
+   "implementation": null,
+   "abi_from": "0x36f480c489f4cf6aacf91c7605504a840060e376",
+   "source_name": "CompliantERC20",
+   "control_functions": [
+    "burn(uint256)",
+    "burnFrom(address,uint256)",
+    "grantRole(bytes32,address)",
+    "issuerBurn(address,uint256)",
+    "mint(address,uint256)",
+    "pause()",
+    "renounceRole(bytes32,address)",
+    "revokeRole(bytes32,address)",
+    "setCompliance(address)",
+    "setFrozenTokens(address,uint256,uint256)",
+    "unpause()"
+   ],
+   "view_functions_matching": [
+    "DEFAULT_ADMIN_ROLE()",
+    "ENFORCER_ROLE()",
+    "ISSUER_ROLE()",
+    "PAUSER_ROLE()",
+    "compliance()",
+    "getFrozenTokens(address,uint256)",
+    "getRoleAdmin(bytes32)",
+    "hasRole(bytes32,address)",
+    "paused()"
+   ],
+   "values_at_pinned_block": {
+    "DEFAULT_ADMIN_ROLE": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "DOMAIN_SEPARATOR": "0x9711c1a713c3c77d858a61747cccf8083e1b0ce879900ffb245719b1a82020ea",
+    "ENFORCER_ROLE": "0x973ef39d76cc2c6090feab1c030bec6ab5db557f64df047a4c4f9b5953cf1df3",
+    "ISSUER_ROLE": "0x114e74f6ea3bd819998f78687bfcb11b140da08e9b7d222fa9c1f1ba1f2aa122",
+    "PAUSER_ROLE": "0x65d7a28e3265b37a6474929f336521b332c1681b933f6cb9f3376673440d862a",
+    "compliance": "0x7aa92401df4c0f52e744bb5c9d96caf5ab07d026",
+    "decimals": 6,
+    "name": "NF01",
+    "paused": false,
+    "symbol": "NF01",
+    "totalSupply": 10000000000000
+   },
+   "role_events": {
+    "granted": 4,
+    "revoked": 0,
+    "ownership_transfers": 0
+   },
+   "current_role_holders": [
+    {
+     "role": "DEFAULT_ADMIN_ROLE",
+     "account": "0x14f918b1739e325ef588b725f1ee63c6215db335"
+    },
+    {
+     "role": "ISSUER_ROLE",
+     "account": "0x14f918b1739e325ef588b725f1ee63c6215db335"
+    },
+    {
+     "role": "PAUSER_ROLE",
+     "account": "0x14f918b1739e325ef588b725f1ee63c6215db335"
+    },
+    {
+     "role": "ENFORCER_ROLE",
+     "account": "0x14f918b1739e325ef588b725f1ee63c6215db335"
+    }
+   ],
+   "token": {
+    "symbol": "NF01",
+    "total_supply": 10000000.0,
+    "holders": "1"
+   },
+   "contract_holders": [
+    {
+     "name": "unnamed contract",
+     "address": "0x9B170C46e8f8B9E7706abca1045828dE45619e10",
+     "balance": 10000000.0
+    }
+   ]
+  },
+  "0x424cdecec00bfe64be85f2d53a3e49ee28d05f05": {
+   "label": "NF02 (NF02)",
+   "name": "NF02",
+   "is_contract": true,
+   "verified": false,
+   "proxy_type": null,
+   "implementation": null,
+   "control_functions": [],
+   "view_functions_matching": [],
+   "values_at_pinned_block": {},
+   "role_events": {
+    "granted": 4,
+    "revoked": 0,
+    "ownership_transfers": 0
+   },
+   "current_role_holders": [
+    {
+     "role": "DEFAULT_ADMIN_ROLE",
+     "account": "0x14f918b1739e325ef588b725f1ee63c6215db335"
+    },
+    {
+     "role": "0x114e74f6ea3bd819998f78687bfcb11b140da08e9b7d222fa9c1f1ba1f2aa122",
+     "account": "0x14f918b1739e325ef588b725f1ee63c6215db335"
+    },
+    {
+     "role": "0x65d7a28e3265b37a6474929f336521b332c1681b933f6cb9f3376673440d862a",
+     "account": "0x14f918b1739e325ef588b725f1ee63c6215db335"
+    },
+    {
+     "role": "0x973ef39d76cc2c6090feab1c030bec6ab5db557f64df047a4c4f9b5953cf1df3",
+     "account": "0x14f918b1739e325ef588b725f1ee63c6215db335"
+    }
+   ],
+   "token": {
+    "symbol": "NF02",
+    "total_supply": 20000000.0,
+    "holders": "1"
+   },
+   "contract_holders": [
+    {
+     "name": "unnamed contract",
+     "address": "0x9B170C46e8f8B9E7706abca1045828dE45619e10",
+     "balance": 20000000.0
+    }
+   ]
+  },
+  "0x6a05c0a11aae5366f0a2520695b516ff6372f26c": {
+   "label": "NF03 (NF03)",
+   "name": "NF03",
+   "is_contract": true,
+   "verified": false,
+   "proxy_type": null,
+   "implementation": null,
+   "control_functions": [],
+   "view_functions_matching": [],
+   "values_at_pinned_block": {},
+   "role_events": {
+    "granted": 4,
+    "revoked": 0,
+    "ownership_transfers": 0
+   },
+   "current_role_holders": [
+    {
+     "role": "DEFAULT_ADMIN_ROLE",
+     "account": "0x14f918b1739e325ef588b725f1ee63c6215db335"
+    },
+    {
+     "role": "0x114e74f6ea3bd819998f78687bfcb11b140da08e9b7d222fa9c1f1ba1f2aa122",
+     "account": "0x14f918b1739e325ef588b725f1ee63c6215db335"
+    },
+    {
+     "role": "0x65d7a28e3265b37a6474929f336521b332c1681b933f6cb9f3376673440d862a",
+     "account": "0x14f918b1739e325ef588b725f1ee63c6215db335"
+    },
+    {
+     "role": "0x973ef39d76cc2c6090feab1c030bec6ab5db557f64df047a4c4f9b5953cf1df3",
+     "account": "0x14f918b1739e325ef588b725f1ee63c6215db335"
+    }
+   ],
+   "token": {
+    "symbol": "NF03",
+    "total_supply": 5000000.0,
+    "holders": "1"
+   },
+   "contract_holders": [
+    {
+     "name": "unnamed contract",
+     "address": "0x8b6878e92fC08c89fBd7E36388492De839FEedFd",
+     "balance": 5000000.0
+    }
+   ]
+  },
+  "0x8fff24202c1360324571df9ca8aff5137a963492": {
+   "label": "TokenOne TIDC (TKONE01)",
+   "name": "RwaVaultV3",
+   "is_contract": true,
+   "verified": true,
+   "proxy_type": null,
+   "implementation": null,
+   "abi_from": "0x8fff24202c1360324571df9ca8aff5137a963492",
+   "source_name": "RwaVaultV3",
+   "control_functions": [
+    "deposit(uint256,address)",
+    "grantRole(bytes32,address)",
+    "mint(uint256,address)",
+    "pause()",
+    "redeem(uint256,address,address)",
+    "renounceRole(bytes32,address)",
+    "reportDeployedCapital(uint256)",
+    "returnCapital(uint256)",
+    "revokeRole(bytes32,address)",
+    "setCompliance(address)",
+    "setFrozenTokens(address,uint256,uint256)",
+    "setWithdrawPolicy(address)",
+    "unpause()",
+    "withdraw(uint256,address,address)",
+    "withdrawCapital(address,uint256)"
+   ],
+   "view_functions_matching": [
+    "DEFAULT_ADMIN_ROLE()",
+    "ENFORCER_ROLE()",
+    "ISSUER_ROLE()",
+    "MANAGER_ROLE()",
+    "ORACLE_ROLE()",
+    "PAUSER_ROLE()",
+    "compliance()",
+    "deployedCapital()",
+    "getFrozenTokens(address,uint256)",
+    "getRoleAdmin(bytes32)",
+    "hasRole(bytes32,address)",
+    "maxDeposit(address)",
+    "maxMint(address)",
+    "maxRedeem(address)",
+    "maxWithdraw(address)",
+    "minFirstDeposit()",
+    "paused()",
+    "previewDeposit(uint256)",
+    "previewMint(uint256)",
+    "previewRedeem(uint256)",
+    "previewWithdraw(uint256)",
+    "withdrawPolicy()"
+   ],
+   "values_at_pinned_block": {
+    "DEFAULT_ADMIN_ROLE": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "ENFORCER_ROLE": "0x973ef39d76cc2c6090feab1c030bec6ab5db557f64df047a4c4f9b5953cf1df3",
+    "ISSUER_ROLE": "0x114e74f6ea3bd819998f78687bfcb11b140da08e9b7d222fa9c1f1ba1f2aa122",
+    "MANAGER_ROLE": "0x241ecf16d79d0f8dbfb92cbc07fe17840425976cf0667f022fe9877caa831b08",
+    "ORACLE_ROLE": "0x68e79a7bf1e0bc45d0a330c573bc367f9cf464fd326078812f301165fbda4ef1",
+    "PAUSER_ROLE": "0x65d7a28e3265b37a6474929f336521b332c1681b933f6cb9f3376673440d862a",
+    "asset": "0xe14c117ea3eba1728cc8003590c04eb641f1e268",
+    "compliance": "0x0000000000000000000000000000000000000000",
+    "contractURI": "ipfs://bafkreidkerqd64br65ejbgx2ref7so5mj4e7ar7nrkmpc57laimlg4ofl4",
+    "decimals": 6,
+    "deployedCapital": 170593245096,
+    "idleAssets": 0,
+    "maxReportAge": 86400,
+    "maxReportDeviationBps": 1000,
+    "minFirstDeposit": 0,
+    "name": "TokenOne TIDC",
+    "paused": false,
+    "reportedAt": 1796213480,
+    "symbol": "TKONE01",
+    "totalAssets": 170593245096,
+    "totalSupply": 166312028806,
+    "unbookedAssets": 0,
+    "withdrawPolicy": "0x0000000000000000000000000000000000000000"
+   },
+   "role_events": {
+    "granted": 6,
+    "revoked": 0,
+    "ownership_transfers": 0
+   },
+   "current_role_holders": [
+    {
+     "role": "DEFAULT_ADMIN_ROLE",
+     "account": "0x14f918b1739e325ef588b725f1ee63c6215db335"
+    },
+    {
+     "role": "ISSUER_ROLE",
+     "account": "0x0000000000000000000000000000000000000000"
+    },
+    {
+     "role": "MANAGER_ROLE",
+     "account": "0x85842da474e6e943f3980dea69bd80deb1883803"
+    },
+    {
+     "role": "PAUSER_ROLE",
+     "account": "0x14f918b1739e325ef588b725f1ee63c6215db335"
+    },
+    {
+     "role": "ORACLE_ROLE",
+     "account": "0x14f918b1739e325ef588b725f1ee63c6215db335"
+    },
+    {
+     "role": "ENFORCER_ROLE",
+     "account": "0x14f918b1739e325ef588b725f1ee63c6215db335"
+    }
+   ],
+   "token": {
+    "symbol": "TKONE01",
+    "total_supply": 166312.028806,
+    "holders": "6"
+   },
+   "contract_holders": [
+    {
+     "name": "unnamed contract",
+     "address": "0x8F5211B6007686E47311835aE51C8bb05F5Bb2D9",
+     "balance": 65953.833637
+    },
+    {
+     "name": "unnamed contract",
+     "address": "0xB2A452Ff403465FfCb7A11E9a97B907821f38424",
+     "balance": 59086.488335
+    },
+    {
+     "name": "unnamed contract",
+     "address": "0xed1B658021DA546598f866beeA166DBD29a92382",
+     "balance": 39426.178146
+    },
+    {
+     "name": "unnamed contract",
+     "address": "0x8991839C283a8BA1181E2E4Ed6e2aBBf8BA4B0dE",
+     "balance": 1795.598691
+    },
+    {
+     "name": "unnamed contract",
+     "address": "0xD56BdE13e50cAa8F7d835a842AE683df93d25210",
+     "balance": 49.925007
+    }
+   ]
+  },
+  "0x1811630b90e6966573e809270a5e9316a25de6fe": {
+   "label": "Rayls Token One 02 (RLSTKONE02)",
+   "name": "Rayls Token One 02",
+   "is_contract": true,
+   "verified": false,
+   "proxy_type": "eip1967",
+   "implementation": "0xd04DeaBa7fD06634764CbFfe140011C69063aC77",
+   "abi_from": "0xd04DeaBa7fD06634764CbFfe140011C69063aC77",
+   "source_name": "LagoonVault",
+   "control_functions": [
+    "acceptOwnership()",
+    "addToBlacklist(address[])",
+    "addToWhitelist(address[])",
+    "cancelRequestDeposit()",
+    "cancelRequestDeposit(address)",
+    "cancelRequestRedeem(address)",
+    "claimSharesAndRequestRedeem(uint256)",
+    "deposit(uint256,address)",
+    "deposit(uint256,address,address)",
+    "lockSuperOperator()",
+    "mint(uint256,address)",
+    "mint(uint256,address,address)",
+    "pause()",
+    "redeem(uint256,address,address)",
+    "renounceOwnership()",
+    "requestDeposit(uint256,address,address)",
+    "requestDeposit(uint256,address,address,address)",
+    "requestRedeem(uint256,address,address)",
+    "revokeFromBlacklist(address[])",
+    "revokeFromWhitelist(address[])",
+    "setOperator(address,bool)",
+    "settleDeposit(uint256)",
+    "settleRedeem(uint256)",
+    "syncDeposit(uint256,address,address)",
+    "syncRedeem(uint256,address,uint256)",
+    "transferOwnership(address)",
+    "unpause()",
+    "updateMaxCap(uint256)",
+    "updateSuperOperator(address)",
+    "updateValuationManager(address)",
+    "updateWhitelistManager(address)",
+    "withdraw(uint256,address,address)"
+   ],
+   "view_functions_matching": [
+    "claimableDepositRequest(uint256,address)",
+    "claimableRedeemRequest(uint256,address)",
+    "isAllowed(address)",
+    "isCompliant(uint256,uint256,uint256)",
+    "isOperator(address,address)",
+    "maxCap()",
+    "maxDeposit(address)",
+    "maxMint(address)",
+    "maxRedeem(address)",
+    "maxWithdraw(address)",
+    "owner()",
+    "paused()",
+    "pendingDepositRequest(uint256,address)",
+    "pendingOwner()",
+    "pendingRedeemRequest(uint256,address)",
+    "previewDeposit(uint256)",
+    "previewMint(uint256)",
+    "previewRedeem(uint256)",
+    "previewSyncDeposit(uint256)",
+    "previewSyncRedeem(uint256)",
+    "previewWithdraw(uint256)"
+   ],
+   "values_at_pinned_block": {
+    "asset": "0xa069d3798feab32994ac5d98a9f011da6024f334",
+    "decimals": 18,
+    "isAsyncOnly": false,
+    "isTotalAssetsValid": true,
+    "maxCap": 300000000000000000000000,
+    "name": "Rayls Token One 02",
+    "owner": "0x73b17a8d2b77269e95cc3079b4d88bdb17cec282",
+    "paused": false,
+    "pendingOwner": "0x0000000000000000000000000000000000000000",
+    "safe": "0x94bd10d7f58d02a4f01b9d45c52f1335df7a7892",
+    "share": "0x1811630b90e6966573e809270a5e9316a25de6fe",
+    "symbol": "RLSTKONE02",
+    "syncMode": 1,
+    "totalAssets": 256566194005478751110155,
+    "totalSupply": 255126954039521877394468,
+    "version": "v0.6.0"
+   },
+   "gate_checks": {
+    "isAllowed(my wallet (no access granted))": false,
+    "isAllowed(zero address)": false,
+    "isAllowed(largest current holder)": true
+   },
+   "role_events": {
+    "granted": 0,
+    "revoked": 0,
+    "ownership_transfers": 2
+   },
+   "current_role_holders": [],
+   "token": {
+    "symbol": "RLSTKONE02",
+    "total_supply": 255126.95403952186,
+    "holders": "9"
+   },
+   "contract_holders": [
+    {
+     "name": "Rayls Token One 02",
+     "address": "0x1811630B90e6966573e809270a5e9316A25DE6fe",
+     "balance": 2e-18
+    }
+   ]
+  },
+  "0xe179a4577d4d4411f4ed58d1c9ff063083080eb4": {
+   "label": "BRL1 Mock (BRL1)",
+   "name": "BRL1 Mock",
+   "is_contract": true,
+   "verified": false,
+   "proxy_type": null,
+   "implementation": null,
+   "control_functions": [],
+   "view_functions_matching": [],
+   "values_at_pinned_block": {},
+   "role_events": {
+    "granted": 0,
+    "revoked": 0,
+    "ownership_transfers": 0
+   },
+   "current_role_holders": [],
+   "token": {
+    "symbol": "BRL1",
+    "total_supply": 1000000.0,
+    "holders": "1"
+   },
+   "contract_holders": []
+  },
+  "0xcacba996ca4c2ac37144ba30bfebc5f7cdbd36d7": {
+   "label": "BRL1p",
+   "name": "BRL1p",
+   "is_contract": true,
+   "verified": true,
+   "proxy_type": null,
+   "implementation": null,
+   "abi_from": "0xcacba996ca4c2ac37144ba30bfebc5f7cdbd36d7",
+   "source_name": "BRL1p",
+   "control_functions": [
+    "burn(address,uint256)",
+    "grantRole(bytes32,address)",
+    "mint(address,uint256)",
+    "pause()",
+    "pauseBridge()",
+    "renounceRole(bytes32,address)",
+    "revokeRole(bytes32,address)",
+    "unpause()",
+    "unpauseBridge()"
+   ],
+   "view_functions_matching": [
+    "BURNER_ROLE()",
+    "DEFAULT_ADMIN_ROLE()",
+    "MINTER_ROLE()",
+    "PAUSER_ROLE()",
+    "UPGRADER_ROLE()",
+    "bridgePaused()",
+    "getRoleAdmin(bytes32)",
+    "hasRole(bytes32,address)",
+    "paused()"
+   ],
+   "values_at_pinned_block": {
+    "BURNER_ROLE": "0x3c11d16cbaffd01df69ce1c404f6340ee057498f5f00246190ea54220576a848",
+    "DEFAULT_ADMIN_ROLE": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "MINTER_ROLE": "0x9f2df0fed2c77648de5860a4cc508cd0818c85b8b8a1ab4ceeef8d981c8956a6",
+    "PAUSER_ROLE": "0x65d7a28e3265b37a6474929f336521b332c1681b933f6cb9f3376673440d862a",
+    "UPGRADER_ROLE": "0x189ab7a9244df0848122154315af71fe140f3db0fe014031783b0946b8c9d2e3",
+    "UPGRADE_INTERFACE_VERSION": "5.0.0",
+    "bridgePaused": false,
+    "decimals": 18,
+    "name": "",
+    "paused": false,
+    "proxiableUUID": "0x360894a13ba1a3210667c828492db98dca3e2076cc3735a920a3ca505d382bbc",
+    "symbol": "",
+    "totalSupply": 0
+   },
+   "role_events": {
+    "granted": 0,
+    "revoked": 0,
+    "ownership_transfers": 0
+   },
+   "current_role_holders": []
+  },
+  "0x2bdbd4001eaf67077105b388a5cf2df26c65f1b7": {
+   "label": "RwaVaultV3",
+   "name": "RwaVaultV3",
+   "is_contract": true,
+   "verified": true,
+   "proxy_type": null,
+   "implementation": null,
+   "abi_from": "0x2bdbd4001eaf67077105b388a5cf2df26c65f1b7",
+   "source_name": "RwaVaultV3",
+   "control_functions": [
+    "deposit(uint256,address)",
+    "grantRole(bytes32,address)",
+    "mint(uint256,address)",
+    "pause()",
+    "redeem(uint256,address,address)",
+    "renounceRole(bytes32,address)",
+    "reportDeployedCapital(uint256)",
+    "returnCapital(uint256)",
+    "revokeRole(bytes32,address)",
+    "setCompliance(address)",
+    "setFrozenTokens(address,uint256,uint256)",
+    "setWithdrawPolicy(address)",
+    "unpause()",
+    "withdraw(uint256,address,address)",
+    "withdrawCapital(address,uint256)"
+   ],
+   "view_functions_matching": [
+    "DEFAULT_ADMIN_ROLE()",
+    "ENFORCER_ROLE()",
+    "ISSUER_ROLE()",
+    "MANAGER_ROLE()",
+    "ORACLE_ROLE()",
+    "PAUSER_ROLE()",
+    "compliance()",
+    "deployedCapital()",
+    "getFrozenTokens(address,uint256)",
+    "getRoleAdmin(bytes32)",
+    "hasRole(bytes32,address)",
+    "maxDeposit(address)",
+    "maxMint(address)",
+    "maxRedeem(address)",
+    "maxWithdraw(address)",
+    "minFirstDeposit()",
+    "paused()",
+    "previewDeposit(uint256)",
+    "previewMint(uint256)",
+    "previewRedeem(uint256)",
+    "previewWithdraw(uint256)",
+    "withdrawPolicy()"
+   ],
+   "values_at_pinned_block": {
+    "DEFAULT_ADMIN_ROLE": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "ENFORCER_ROLE": "0x973ef39d76cc2c6090feab1c030bec6ab5db557f64df047a4c4f9b5953cf1df3",
+    "ISSUER_ROLE": "0x114e74f6ea3bd819998f78687bfcb11b140da08e9b7d222fa9c1f1ba1f2aa122",
+    "MANAGER_ROLE": "0x241ecf16d79d0f8dbfb92cbc07fe17840425976cf0667f022fe9877caa831b08",
+    "ORACLE_ROLE": "0x68e79a7bf1e0bc45d0a330c573bc367f9cf464fd326078812f301165fbda4ef1",
+    "PAUSER_ROLE": "0x65d7a28e3265b37a6474929f336521b332c1681b933f6cb9f3376673440d862a",
+    "asset": "0xe14c117ea3eba1728cc8003590c04eb641f1e268",
+    "compliance": "0x0000000000000000000000000000000000000000",
+    "contractURI": "ipfs://bafkreiaev3vtjzfpdidghimufkcfw5j42erru4b2npaa6ssxwljvhkhu3i",
+    "decimals": 6,
+    "deployedCapital": 212173687899,
+    "idleAssets": 0,
+    "maxReportAge": 86400,
+    "maxReportDeviationBps": 1000,
+    "minFirstDeposit": 0,
+    "name": "AMC TIDC",
+    "paused": false,
+    "reportedAt": 1796213460,
+    "symbol": "AMC01",
+    "totalAssets": 212173687899,
+    "totalSupply": 191442095051,
+    "unbookedAssets": 0,
+    "withdrawPolicy": "0x0000000000000000000000000000000000000000"
+   },
+   "role_events": {
+    "granted": 6,
+    "revoked": 0,
+    "ownership_transfers": 0
+   },
+   "current_role_holders": [
+    {
+     "role": "DEFAULT_ADMIN_ROLE",
+     "account": "0x14f918b1739e325ef588b725f1ee63c6215db335"
+    },
+    {
+     "role": "ISSUER_ROLE",
+     "account": "0x0000000000000000000000000000000000000000"
+    },
+    {
+     "role": "MANAGER_ROLE",
+     "account": "0xa9d16bbbbd38a5b59c80d988eb8907054b032fbb"
+    },
+    {
+     "role": "PAUSER_ROLE",
+     "account": "0x14f918b1739e325ef588b725f1ee63c6215db335"
+    },
+    {
+     "role": "ORACLE_ROLE",
+     "account": "0x14f918b1739e325ef588b725f1ee63c6215db335"
+    },
+    {
+     "role": "ENFORCER_ROLE",
+     "account": "0x14f918b1739e325ef588b725f1ee63c6215db335"
+    }
+   ],
+   "token": {
+    "symbol": "AMC01",
+    "total_supply": 191442.095051,
+    "holders": "8"
+   },
+   "contract_holders": [
+    {
+     "name": "unnamed contract",
+     "address": "0xA76efE7EE3846D00F73a0F6ee3134bbc323e5F19",
+     "balance": 186792.058853
+    },
+    {
+     "name": "unnamed contract",
+     "address": "0x976221713C837a67be173C3bcf11B170566Dc4d9",
+     "balance": 921.469521
+    },
+    {
+     "name": "unnamed contract",
+     "address": "0xA94945BE8f1F9fbc4fa3c4ffbC3b5235a3A4b495",
+     "balance": 921.429697
+    },
+    {
+     "name": "unnamed contract",
+     "address": "0x87cC2E551281597e64dD1Cc32d52dEcb58cf8EeD",
+     "balance": 921.409098
+    },
+    {
+     "name": "unnamed contract",
+     "address": "0x6Fc4d1820bCa89D81e286BBC0291dd08c4D58520",
+     "balance": 921.409098
+    },
+    {
+     "name": "unnamed contract",
+     "address": "0x7fbbeAa2b1b8dfA483cFb2C409C82a6CF9d70949",
+     "balance": 908.864239
+    },
+    {
+     "name": "unnamed contract",
+     "address": "0xB17e47aa92d355Ca59d628993dE746A20F8f43C1",
+     "balance": 45.454545
+    },
+    {
+     "name": "unnamed contract",
+     "address": "0x0D11190f2B93C4571F05Bb903409a528894D8944",
+     "balance": 10.0
+    }
+   ]
+  },
+  "0xd04deaba7fd06634764cbffe140011c69063ac77": {
+   "label": "LagoonVault",
+   "name": "LagoonVault",
+   "is_contract": true,
+   "verified": true,
+   "proxy_type": null,
+   "implementation": null,
+   "abi_from": "0xd04deaba7fd06634764cbffe140011c69063ac77",
+   "source_name": "LagoonVault",
+   "control_functions": [
+    "acceptOwnership()",
+    "addToBlacklist(address[])",
+    "addToWhitelist(address[])",
+    "cancelRequestDeposit()",
+    "cancelRequestDeposit(address)",
+    "cancelRequestRedeem(address)",
+    "claimSharesAndRequestRedeem(uint256)",
+    "deposit(uint256,address)",
+    "deposit(uint256,address,address)",
+    "lockSuperOperator()",
+    "mint(uint256,address)",
+    "mint(uint256,address,address)",
+    "pause()",
+    "redeem(uint256,address,address)",
+    "renounceOwnership()",
+    "requestDeposit(uint256,address,address)",
+    "requestDeposit(uint256,address,address,address)",
+    "requestRedeem(uint256,address,address)",
+    "revokeFromBlacklist(address[])",
+    "revokeFromWhitelist(address[])",
+    "setOperator(address,bool)",
+    "settleDeposit(uint256)",
+    "settleRedeem(uint256)",
+    "syncDeposit(uint256,address,address)",
+    "syncRedeem(uint256,address,uint256)",
+    "transferOwnership(address)",
+    "unpause()",
+    "updateMaxCap(uint256)",
+    "updateSuperOperator(address)",
+    "updateValuationManager(address)",
+    "updateWhitelistManager(address)",
+    "withdraw(uint256,address,address)"
+   ],
+   "view_functions_matching": [
+    "claimableDepositRequest(uint256,address)",
+    "claimableRedeemRequest(uint256,address)",
+    "isAllowed(address)",
+    "isCompliant(uint256,uint256,uint256)",
+    "isOperator(address,address)",
+    "maxCap()",
+    "maxDeposit(address)",
+    "maxMint(address)",
+    "maxRedeem(address)",
+    "maxWithdraw(address)",
+    "owner()",
+    "paused()",
+    "pendingDepositRequest(uint256,address)",
+    "pendingOwner()",
+    "pendingRedeemRequest(uint256,address)",
+    "previewDeposit(uint256)",
+    "previewMint(uint256)",
+    "previewRedeem(uint256)",
+    "previewSyncDeposit(uint256)",
+    "previewSyncRedeem(uint256)",
+    "previewWithdraw(uint256)"
+   ],
+   "values_at_pinned_block": {
+    "asset": "0x0000000000000000000000000000000000000000",
+    "decimals": 0,
+    "isAsyncOnly": false,
+    "isTotalAssetsValid": false,
+    "maxCap": 0,
+    "name": "",
+    "owner": "0x0000000000000000000000000000000000000000",
+    "paused": false,
+    "pendingOwner": "0x0000000000000000000000000000000000000000",
+    "safe": "0x0000000000000000000000000000000000000000",
+    "share": "0xd04deaba7fd06634764cbffe140011c69063ac77",
+    "symbol": "",
+    "syncMode": 0,
+    "totalAssets": 0,
+    "totalSupply": 0,
+    "version": "v0.6.0"
+   },
+   "gate_checks": {
+    "isAllowed(my wallet (no access granted))": "error: {'code': 3, 'message': 'execution revert",
+    "isAllowed(zero address)": "error: {'code': 3, 'message': 'execution revert"
+   },
+   "role_events": {
+    "granted": 0,
+    "revoked": 0,
+    "ownership_transfers": 0
+   },
+   "current_role_holders": []
+  },
+  "0x6fd3d1339e027d4c6d95af36b99ac32f379d7f88": {
+   "label": "LagoonVaultProxy",
+   "name": "LagoonVaultProxy",
+   "is_contract": true,
+   "verified": true,
+   "proxy_type": "eip1967",
+   "implementation": "0xfF04a00Cb539617ff2AbBF23AEE037A1C52Bc5d5",
+   "abi_from": "0xfF04a00Cb539617ff2AbBF23AEE037A1C52Bc5d5",
+   "source_name": "Vault",
+   "control_functions": [
+    "acceptOwnership()",
+    "addToWhitelist(address[])",
+    "cancelRequestDeposit()",
+    "claimSharesAndRequestRedeem(uint256)",
+    "deposit(uint256,address)",
+    "deposit(uint256,address,address)",
+    "disableWhitelist()",
+    "mint(uint256,address)",
+    "mint(uint256,address,address)",
+    "pause()",
+    "redeem(uint256,address,address)",
+    "renounceOwnership()",
+    "requestDeposit(uint256,address,address)",
+    "requestDeposit(uint256,address,address,address)",
+    "requestRedeem(uint256,address,address)",
+    "revokeFromWhitelist(address[])",
+    "setOperator(address,bool)",
+    "settleDeposit(uint256)",
+    "settleRedeem(uint256)",
+    "syncDeposit(uint256,address,address)",
+    "transferOwnership(address)",
+    "unpause()",
+    "updateValuationManager(address)",
+    "updateWhitelistManager(address)",
+    "withdraw(uint256,address,address)"
+   ],
+   "view_functions_matching": [
+    "claimableDepositRequest(uint256,address)",
+    "claimableRedeemRequest(uint256,address)",
+    "getRolesStorage()",
+    "isOperator(address,address)",
+    "isWhitelisted(address)",
+    "maxDeposit(address)",
+    "maxMint(address)",
+    "maxRedeem(address)",
+    "maxWithdraw(address)",
+    "owner()",
+    "paused()",
+    "pendingDepositRequest(uint256,address)",
+    "pendingOwner()",
+    "pendingRedeemRequest(uint256,address)",
+    "previewDeposit(uint256)",
+    "previewMint(uint256)",
+    "previewRedeem(uint256)",
+    "previewWithdraw(uint256)"
+   ],
+   "values_at_pinned_block": {
+    "MAX_MANAGEMENT_RATE": 1000,
+    "MAX_PERFORMANCE_RATE": 5000,
+    "MAX_PROTOCOL_RATE": 3000,
+    "asset": "0x0000000000000000000000000000000000000400",
+    "decimals": 18,
+    "isTotalAssetsValid": false,
+    "name": "test",
+    "owner": "0xb03eda433d5bb1ef76b63087d4042a92c02822bd",
+    "paused": false,
+    "pendingOwner": "0x0000000000000000000000000000000000000000",
+    "safe": "0xb03eda433d5bb1ef76b63087d4042a92c02822bd",
+    "share": "0x6fd3d1339e027d4c6d95af36b99ac32f379d7f88",
+    "symbol": "test",
+    "totalAssets": 0,
+    "totalSupply": 0,
+    "version": "v0.5.1"
+   },
+   "gate_checks": {
+    "isWhitelisted(my wallet (no access granted))": false,
+    "isWhitelisted(zero address)": true
+   },
+   "role_events": {
+    "granted": 0,
+    "revoked": 0,
+    "ownership_transfers": 1
+   },
+   "current_role_holders": []
+  },
+  "0xf29514c94db6d5780f2b6372abaeb0f1f5460070": {
+   "label": "LagoonVaultProxy",
+   "name": "LagoonVaultProxy",
+   "is_contract": true,
+   "verified": true,
+   "proxy_type": "eip1967",
+   "implementation": "0x09c518C2932AC8866754be7e2988d6e6d5704654",
+   "abi_from": "0x09c518C2932AC8866754be7e2988d6e6d5704654",
+   "source_name": "MockLogicRegistry",
+   "control_functions": [],
+   "view_functions_matching": [],
+   "values_at_pinned_block": {},
+   "role_events": {
+    "granted": 0,
+    "revoked": 0,
+    "ownership_transfers": 0
+   },
+   "current_role_holders": []
+  },
+  "0x0000000000000000000000000000000000000400": {
+   "label": "USDr (gas token)",
+   "name": "USD Rayls",
+   "is_contract": true,
+   "verified": false,
+   "proxy_type": null,
+   "implementation": null,
+   "control_functions": [],
+   "view_functions_matching": [],
+   "values_at_pinned_block": {},
+   "token": {
+    "symbol": "USDr",
+    "total_supply": 24956.168434933505,
+    "holders": "1267"
+   },
+   "contract_holders": [
+    {
+     "name": "unnamed contract",
+     "address": "0x07BEBED47383E1BF3eC4f75EaB2c65a0efF00Fa1",
+     "balance": 2629.3643280416727
+    },
+    {
+     "name": "ERC1967Proxy",
+     "address": "0x9B65aA6516D7493727f7465F03CcdfC3500C8393",
+     "balance": 835.8704969015491
+    },
+    {
+     "name": "SendUln302",
+     "address": "0xC39161c743D0307EB9BCc9FEF03eeb9Dc4802de7",
+     "balance": 357.14924258969944
+    },
+    {
+     "name": "unnamed contract",
+     "address": "0x8829509bE0D220b8b10aB47c4184729fB0aE5da2",
+     "balance": 16.98766234
+    },
+    {
+     "name": "unnamed contract",
+     "address": "0xe0Ad8C699Ee0A9F8000a18307F677746f2Caa43B",
+     "balance": 11.047982125860981
+    },
+    {
+     "name": "unnamed contract",
+     "address": "0x9df34Ef8AF24F480c6c0590C1980f7Fa565A9eEc",
+     "balance": 2.9973610416
+    },
+    {
+     "name": "AlgebraCommunityVault",
+     "address": "0x13E7EA93f9b9EA991549334e3f0a1ef46d7C2bFb",
+     "balance": 0.9142595183257473
+    },
+    {
+     "name": "unnamed contract",
+     "address": "0x0607fe6273928040f7eb5Eb47FA20a9356B2Ebb3",
+     "balance": 0.5
+    },
+    {
+     "name": "unnamed contract",
+     "address": "0xa943Dd1493b268E2c7ee0Fa1e766134d97a82958",
+     "balance": 0.32
+    },
+    {
+     "name": "CreditMessaging",
+     "address": "0x674843C06FF83502ddb4D37c2E09C01cdA38cbc8",
+     "balance": 0.16433505619469224
+    },
+    {
+     "name": "unnamed contract",
+     "address": "0x9aF549F76Db545b77FEB12E477fe9313a6D28dDe",
+     "balance": 0.15101092402
+    },
+    {
+     "name": "unnamed contract",
+     "address": "0x3902F13C70Cf7519100c2171a246b2f6E3797d1c",
+     "balance": 0.1
+    }
+   ]
+  },
+  "0x7aa92401df4c0f52e744bb5c9d96caf5ab07d026": {
+   "label": "compliance of RwaVaultV3",
+   "name": "ERC1967Proxy",
+   "is_contract": true,
+   "verified": true,
+   "proxy_type": "eip1967",
+   "implementation": "0x539381daa5012B8E8cF91b79cD21865020cb7518",
+   "abi_from": "0x539381daa5012B8E8cF91b79cD21865020cb7518",
+   "source_name": "ComplianceModuleV2",
+   "control_functions": [
+    "addToAllowlist(address,uint256[])",
+    "grantRole(bytes32,address)",
+    "removeFromAllowlist(address,uint256[])",
+    "renounceRole(bytes32,address)",
+    "revokeRole(bytes32,address)",
+    "setAllowedForAsset(address,uint256,address,bool)",
+    "setAllowedForAssetBatch(address,uint256[],address,bool)",
+    "setKyc(address,bool)",
+    "setKycBatch(address[],bool)",
+    "setTokenAllowed(uint256,address,bool)"
+   ],
+   "view_functions_matching": [
+    "DEFAULT_ADMIN_ROLE()",
+    "MANAGER_ROLE()",
+    "UPGRADER_ROLE()",
+    "getRoleAdmin(bytes32)",
+    "hasRole(bytes32,address)",
+    "identityOf(address)",
+    "isAllowedForAsset(address,uint256,address)",
+    "isAllowedForAssetRaw(address,uint256,address)",
+    "isAllowedForToken(uint256,address)",
+    "isKycApproved(address)"
+   ],
+   "values_at_pinned_block": {
+    "DEFAULT_ADMIN_ROLE": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "MANAGER_ROLE": "0x241ecf16d79d0f8dbfb92cbc07fe17840425976cf0667f022fe9877caa831b08",
+    "UPGRADER_ROLE": "0x189ab7a9244df0848122154315af71fe140f3db0fe014031783b0946b8c9d2e3",
+    "UPGRADE_INTERFACE_VERSION": "5.0.0",
+    "contractURI": "",
+    "proxiableUUID": "error: {'code': 3, 'data': '0xe07c8dba', 'message': 'execution reve"
+   },
+   "gate_checks": {
+    "isKycApproved(my wallet (no access granted))": false,
+    "isKycApproved(zero address)": false
+   },
+   "role_events": {
+    "granted": 3,
+    "revoked": 0,
+    "ownership_transfers": 0
+   },
+   "current_role_holders": [
+    {
+     "role": "DEFAULT_ADMIN_ROLE",
+     "account": "0x14f918b1739e325ef588b725f1ee63c6215db335"
+    },
+    {
+     "role": "UPGRADER_ROLE",
+     "account": "0x14f918b1739e325ef588b725f1ee63c6215db335"
+    },
+    {
+     "role": "MANAGER_ROLE",
+     "account": "0x14f918b1739e325ef588b725f1ee63c6215db335"
+    }
+   ]
+  }
+ }
+}

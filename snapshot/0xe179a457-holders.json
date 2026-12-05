@@ -1,0 +1,21 @@
+[
+ {
+  "address": {
+   "ens_domain_name": null,
+   "hash": "0x9070c1daBB11Dd5063dC5F1a8a58E0bBd5B0Eb01",
+   "implementations": [],
+   "is_contract": false,
+   "is_scam": false,
+   "is_verified": false,
+   "metadata": null,
+   "name": null,
+   "private_tags": [],
+   "proxy_type": null,
+   "public_tags": [],
+   "reputation": "ok",
+   "watchlist_names": []
+  },
+  "token_id": null,
+  "value": "1000000000000000000000000"
+ }
+]
