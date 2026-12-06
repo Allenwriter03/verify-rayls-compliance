@@ -1,7 +1,6 @@
 # How can institutions use DeFi and stay compliant?
 
-Data and scripts behind my Medium article of the same name: MEDIUM LINK
-
+Data and scripts behind my Medium article of the same name: https://medium.com/@allenwriter03/how-can-institutions-use-defi-and-stay-compliant-24487472d8ba?sharedUserId=allenwriter03
 Three read-only Python scripts read the compliance controls written into TokenOne's contracts on the Rayls Public Chain (chain ID 72957). Each run pins every contract call to one block, saves every raw response, and prints the SHA-256 of each saved file at the end of its output.
 
 | Run | Script | Output | Pinned block | Time (UTC) |
